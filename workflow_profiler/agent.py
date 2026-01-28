@@ -220,6 +220,8 @@ class WorkflowProfilerAgent:
 
         try:
             # Stream through the graph to get phase updates
+            # Keep track of the final state as we stream
+            final_state = {}
             for state in self.graph.stream(initial_state):
                 if on_phase:
                     # Extract current phase from state
@@ -227,9 +229,11 @@ class WorkflowProfilerAgent:
                         if isinstance(node_state, dict):
                             phase = node_state.get("current_phase", node_name)
                             on_phase(phase, node_state)
+                # Update final_state with each streamed chunk
+                for node_name, node_state in state.items():
+                    if isinstance(node_state, dict):
+                        final_state.update(node_state)
 
-            # Get final state
-            final_state = self.graph.invoke(initial_state)
             return final_state.get("final_report", {})
 
         except Exception as e:
