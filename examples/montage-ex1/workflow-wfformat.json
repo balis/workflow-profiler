@@ -1,0 +1,3662 @@
+{
+  "name": "montage",
+  "schemaVersion": "1.5",
+  "createdAt": "2025-12-03T08:16:36.176882Z",
+  "workflow": {
+    "specification": {
+      "tasks": [
+        {
+          "name": "mProject_1",
+          "id": "ID000000",
+          "parents": [],
+          "children": [
+            "ID000008",
+            "ID000009",
+            "ID000010",
+            "ID000023"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-j1420198.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-j1420198.fits",
+            "p2mass-atlas-990502s-j1420198_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_2",
+          "id": "ID000001",
+          "parents": [],
+          "children": [
+            "ID000011",
+            "ID000012",
+            "ID000024"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-j1350092.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-j1350092.fits",
+            "p2mass-atlas-990502s-j1350092_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_3",
+          "id": "ID000002",
+          "parents": [],
+          "children": [
+            "ID000008",
+            "ID000011",
+            "ID000013",
+            "ID000014",
+            "ID000015",
+            "ID000025"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-j1420186.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-j1420186.fits",
+            "p2mass-atlas-990502s-j1420186_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_4",
+          "id": "ID000003",
+          "parents": [],
+          "children": [
+            "ID000009",
+            "ID000013",
+            "ID000016",
+            "ID000017",
+            "ID000018",
+            "ID000026"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-j1430080.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-j1430080.fits",
+            "p2mass-atlas-990502s-j1430080_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_5",
+          "id": "ID000004",
+          "parents": [],
+          "children": [
+            "ID000016",
+            "ID000019",
+            "ID000027"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-j1440198.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-j1440198.fits",
+            "p2mass-atlas-990502s-j1440198_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_6",
+          "id": "ID000005",
+          "parents": [],
+          "children": [
+            "ID000010",
+            "ID000012",
+            "ID000014",
+            "ID000028"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-j1350080.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-j1350080.fits",
+            "p2mass-atlas-990502s-j1350080_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_7",
+          "id": "ID000006",
+          "parents": [],
+          "children": [
+            "ID000015",
+            "ID000017",
+            "ID000020",
+            "ID000029"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-j1430092.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-j1430092.fits",
+            "p2mass-atlas-990502s-j1430092_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_8",
+          "id": "ID000007",
+          "parents": [],
+          "children": [
+            "ID000018",
+            "ID000019",
+            "ID000020",
+            "ID000030"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-j1440186.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-j1440186.fits",
+            "p2mass-atlas-990502s-j1440186_area.fits"
+          ]
+        },
+        {
+          "name": "mDiffFit_9",
+          "id": "ID000008",
+          "parents": [
+            "ID000000",
+            "ID000002"
+          ],
+          "children": [
+            "ID000021"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1420198.fits",
+            "p2mass-atlas-990502s-j1420198_area.fits",
+            "p2mass-atlas-990502s-j1420186.fits",
+            "p2mass-atlas-990502s-j1420186_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "1-fit.000001.000003.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_10",
+          "id": "ID000009",
+          "parents": [
+            "ID000000",
+            "ID000003"
+          ],
+          "children": [
+            "ID000021"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1420198.fits",
+            "p2mass-atlas-990502s-j1420198_area.fits",
+            "p2mass-atlas-990502s-j1430080.fits",
+            "p2mass-atlas-990502s-j1430080_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "1-fit.000001.000004.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_11",
+          "id": "ID000010",
+          "parents": [
+            "ID000000",
+            "ID000005"
+          ],
+          "children": [
+            "ID000021"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1420198.fits",
+            "p2mass-atlas-990502s-j1420198_area.fits",
+            "p2mass-atlas-990502s-j1350080.fits",
+            "p2mass-atlas-990502s-j1350080_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "1-fit.000001.000006.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_12",
+          "id": "ID000011",
+          "parents": [
+            "ID000001",
+            "ID000002"
+          ],
+          "children": [
+            "ID000021"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1350092.fits",
+            "p2mass-atlas-990502s-j1350092_area.fits",
+            "p2mass-atlas-990502s-j1420186.fits",
+            "p2mass-atlas-990502s-j1420186_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "1-fit.000002.000003.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_13",
+          "id": "ID000012",
+          "parents": [
+            "ID000001",
+            "ID000005"
+          ],
+          "children": [
+            "ID000021"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1350092.fits",
+            "p2mass-atlas-990502s-j1350092_area.fits",
+            "p2mass-atlas-990502s-j1350080.fits",
+            "p2mass-atlas-990502s-j1350080_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "1-fit.000002.000006.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_14",
+          "id": "ID000013",
+          "parents": [
+            "ID000002",
+            "ID000003"
+          ],
+          "children": [
+            "ID000021"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1420186.fits",
+            "p2mass-atlas-990502s-j1420186_area.fits",
+            "p2mass-atlas-990502s-j1430080.fits",
+            "p2mass-atlas-990502s-j1430080_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "1-fit.000003.000004.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_15",
+          "id": "ID000014",
+          "parents": [
+            "ID000002",
+            "ID000005"
+          ],
+          "children": [
+            "ID000021"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1420186.fits",
+            "p2mass-atlas-990502s-j1420186_area.fits",
+            "p2mass-atlas-990502s-j1350080.fits",
+            "p2mass-atlas-990502s-j1350080_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "1-fit.000003.000006.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_16",
+          "id": "ID000015",
+          "parents": [
+            "ID000002",
+            "ID000006"
+          ],
+          "children": [
+            "ID000021"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1420186.fits",
+            "p2mass-atlas-990502s-j1420186_area.fits",
+            "p2mass-atlas-990502s-j1430092.fits",
+            "p2mass-atlas-990502s-j1430092_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "1-fit.000003.000007.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_17",
+          "id": "ID000016",
+          "parents": [
+            "ID000003",
+            "ID000004"
+          ],
+          "children": [
+            "ID000021"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1430080.fits",
+            "p2mass-atlas-990502s-j1430080_area.fits",
+            "p2mass-atlas-990502s-j1440198.fits",
+            "p2mass-atlas-990502s-j1440198_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "1-fit.000004.000005.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_18",
+          "id": "ID000017",
+          "parents": [
+            "ID000003",
+            "ID000006"
+          ],
+          "children": [
+            "ID000021"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1430080.fits",
+            "p2mass-atlas-990502s-j1430080_area.fits",
+            "p2mass-atlas-990502s-j1430092.fits",
+            "p2mass-atlas-990502s-j1430092_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "1-fit.000004.000007.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_19",
+          "id": "ID000018",
+          "parents": [
+            "ID000003",
+            "ID000007"
+          ],
+          "children": [
+            "ID000021"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1430080.fits",
+            "p2mass-atlas-990502s-j1430080_area.fits",
+            "p2mass-atlas-990502s-j1440186.fits",
+            "p2mass-atlas-990502s-j1440186_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "1-fit.000004.000008.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_20",
+          "id": "ID000019",
+          "parents": [
+            "ID000004",
+            "ID000007"
+          ],
+          "children": [
+            "ID000021"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1440198.fits",
+            "p2mass-atlas-990502s-j1440198_area.fits",
+            "p2mass-atlas-990502s-j1440186.fits",
+            "p2mass-atlas-990502s-j1440186_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "1-fit.000005.000008.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_21",
+          "id": "ID000020",
+          "parents": [
+            "ID000006",
+            "ID000007"
+          ],
+          "children": [
+            "ID000021"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1430092.fits",
+            "p2mass-atlas-990502s-j1430092_area.fits",
+            "p2mass-atlas-990502s-j1440186.fits",
+            "p2mass-atlas-990502s-j1440186_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "1-fit.000007.000008.txt"
+          ]
+        },
+        {
+          "name": "mConcatFit_22",
+          "id": "ID000021",
+          "parents": [
+            "ID000008",
+            "ID000009",
+            "ID000010",
+            "ID000011",
+            "ID000012",
+            "ID000013",
+            "ID000014",
+            "ID000015",
+            "ID000016",
+            "ID000017",
+            "ID000018",
+            "ID000019",
+            "ID000020"
+          ],
+          "children": [
+            "ID000022"
+          ],
+          "inputFiles": [
+            "1-stat.tbl",
+            "1-fit.000001.000003.txt",
+            "1-fit.000001.000004.txt",
+            "1-fit.000001.000006.txt",
+            "1-fit.000002.000003.txt",
+            "1-fit.000002.000006.txt",
+            "1-fit.000003.000004.txt",
+            "1-fit.000003.000006.txt",
+            "1-fit.000003.000007.txt",
+            "1-fit.000004.000005.txt",
+            "1-fit.000004.000007.txt",
+            "1-fit.000004.000008.txt",
+            "1-fit.000005.000008.txt",
+            "1-fit.000007.000008.txt"
+          ],
+          "outputFiles": [
+            "1-fits.tbl"
+          ]
+        },
+        {
+          "name": "mBgModel_23",
+          "id": "ID000022",
+          "parents": [
+            "ID000021"
+          ],
+          "children": [
+            "ID000023",
+            "ID000024",
+            "ID000025",
+            "ID000026",
+            "ID000027",
+            "ID000028",
+            "ID000029",
+            "ID000030"
+          ],
+          "inputFiles": [
+            "1-images.tbl",
+            "1-fits.tbl"
+          ],
+          "outputFiles": [
+            "1-corrections.tbl"
+          ]
+        },
+        {
+          "name": "mBackground_24",
+          "id": "ID000023",
+          "parents": [
+            "ID000000",
+            "ID000022"
+          ],
+          "children": [
+            "ID000031",
+            "ID000032"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1420198.fits",
+            "p2mass-atlas-990502s-j1420198_area.fits",
+            "1-projected.tbl",
+            "1-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-j1420198.fits",
+            "c2mass-atlas-990502s-j1420198_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_25",
+          "id": "ID000024",
+          "parents": [
+            "ID000001",
+            "ID000022"
+          ],
+          "children": [
+            "ID000031",
+            "ID000032"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1350092.fits",
+            "p2mass-atlas-990502s-j1350092_area.fits",
+            "1-projected.tbl",
+            "1-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-j1350092.fits",
+            "c2mass-atlas-990502s-j1350092_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_26",
+          "id": "ID000025",
+          "parents": [
+            "ID000002",
+            "ID000022"
+          ],
+          "children": [
+            "ID000031",
+            "ID000032"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1420186.fits",
+            "p2mass-atlas-990502s-j1420186_area.fits",
+            "1-projected.tbl",
+            "1-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-j1420186.fits",
+            "c2mass-atlas-990502s-j1420186_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_27",
+          "id": "ID000026",
+          "parents": [
+            "ID000003",
+            "ID000022"
+          ],
+          "children": [
+            "ID000031",
+            "ID000032"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1430080.fits",
+            "p2mass-atlas-990502s-j1430080_area.fits",
+            "1-projected.tbl",
+            "1-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-j1430080.fits",
+            "c2mass-atlas-990502s-j1430080_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_28",
+          "id": "ID000027",
+          "parents": [
+            "ID000004",
+            "ID000022"
+          ],
+          "children": [
+            "ID000031",
+            "ID000032"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1440198.fits",
+            "p2mass-atlas-990502s-j1440198_area.fits",
+            "1-projected.tbl",
+            "1-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-j1440198.fits",
+            "c2mass-atlas-990502s-j1440198_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_29",
+          "id": "ID000028",
+          "parents": [
+            "ID000005",
+            "ID000022"
+          ],
+          "children": [
+            "ID000031",
+            "ID000032"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1350080.fits",
+            "p2mass-atlas-990502s-j1350080_area.fits",
+            "1-projected.tbl",
+            "1-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-j1350080.fits",
+            "c2mass-atlas-990502s-j1350080_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_30",
+          "id": "ID000029",
+          "parents": [
+            "ID000006",
+            "ID000022"
+          ],
+          "children": [
+            "ID000031",
+            "ID000032"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1430092.fits",
+            "p2mass-atlas-990502s-j1430092_area.fits",
+            "1-projected.tbl",
+            "1-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-j1430092.fits",
+            "c2mass-atlas-990502s-j1430092_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_31",
+          "id": "ID000030",
+          "parents": [
+            "ID000007",
+            "ID000022"
+          ],
+          "children": [
+            "ID000031",
+            "ID000032"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-j1440186.fits",
+            "p2mass-atlas-990502s-j1440186_area.fits",
+            "1-projected.tbl",
+            "1-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-j1440186.fits",
+            "c2mass-atlas-990502s-j1440186_area.fits"
+          ]
+        },
+        {
+          "name": "mImgtbl_32",
+          "id": "ID000031",
+          "parents": [
+            "ID000023",
+            "ID000024",
+            "ID000025",
+            "ID000026",
+            "ID000027",
+            "ID000028",
+            "ID000029",
+            "ID000030"
+          ],
+          "children": [
+            "ID000032"
+          ],
+          "inputFiles": [
+            "1-corrected.tbl",
+            "c2mass-atlas-990502s-j1420198.fits",
+            "c2mass-atlas-990502s-j1350092.fits",
+            "c2mass-atlas-990502s-j1420186.fits",
+            "c2mass-atlas-990502s-j1430080.fits",
+            "c2mass-atlas-990502s-j1440198.fits",
+            "c2mass-atlas-990502s-j1350080.fits",
+            "c2mass-atlas-990502s-j1430092.fits",
+            "c2mass-atlas-990502s-j1440186.fits"
+          ],
+          "outputFiles": [
+            "1-updated-corrected.tbl"
+          ]
+        },
+        {
+          "name": "mAdd_33",
+          "id": "ID000032",
+          "parents": [
+            "ID000031",
+            "ID000023",
+            "ID000024",
+            "ID000025",
+            "ID000026",
+            "ID000027",
+            "ID000028",
+            "ID000029",
+            "ID000030"
+          ],
+          "children": [
+            "ID000033",
+            "ID000102"
+          ],
+          "inputFiles": [
+            "1-updated-corrected.tbl",
+            "region.hdr",
+            "c2mass-atlas-990502s-j1420198.fits",
+            "c2mass-atlas-990502s-j1420198_area.fits",
+            "c2mass-atlas-990502s-j1350092.fits",
+            "c2mass-atlas-990502s-j1350092_area.fits",
+            "c2mass-atlas-990502s-j1420186.fits",
+            "c2mass-atlas-990502s-j1420186_area.fits",
+            "c2mass-atlas-990502s-j1430080.fits",
+            "c2mass-atlas-990502s-j1430080_area.fits",
+            "c2mass-atlas-990502s-j1440198.fits",
+            "c2mass-atlas-990502s-j1440198_area.fits",
+            "c2mass-atlas-990502s-j1350080.fits",
+            "c2mass-atlas-990502s-j1350080_area.fits",
+            "c2mass-atlas-990502s-j1430092.fits",
+            "c2mass-atlas-990502s-j1430092_area.fits",
+            "c2mass-atlas-990502s-j1440186.fits",
+            "c2mass-atlas-990502s-j1440186_area.fits"
+          ],
+          "outputFiles": [
+            "1-mosaic.fits",
+            "1-mosaic_area.fits"
+          ]
+        },
+        {
+          "name": "mViewer_34",
+          "id": "ID000033",
+          "parents": [
+            "ID000032"
+          ],
+          "children": [],
+          "inputFiles": [
+            "1-mosaic.fits"
+          ],
+          "outputFiles": [
+            "1-mosaic.png"
+          ]
+        },
+        {
+          "name": "mProject_35",
+          "id": "ID000034",
+          "parents": [],
+          "children": [
+            "ID000042",
+            "ID000043",
+            "ID000057"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-h1440198.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-h1440198.fits",
+            "p2mass-atlas-990502s-h1440198_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_36",
+          "id": "ID000035",
+          "parents": [],
+          "children": [
+            "ID000044",
+            "ID000045",
+            "ID000046",
+            "ID000058"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-h1350080.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-h1350080.fits",
+            "p2mass-atlas-990502s-h1350080_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_37",
+          "id": "ID000036",
+          "parents": [],
+          "children": [
+            "ID000044",
+            "ID000047",
+            "ID000059"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-h1350092.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-h1350092.fits",
+            "p2mass-atlas-990502s-h1350092_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_38",
+          "id": "ID000037",
+          "parents": [],
+          "children": [
+            "ID000048",
+            "ID000049",
+            "ID000050",
+            "ID000060"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-h1430092.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-h1430092.fits",
+            "p2mass-atlas-990502s-h1430092_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_39",
+          "id": "ID000038",
+          "parents": [],
+          "children": [
+            "ID000042",
+            "ID000048",
+            "ID000051",
+            "ID000061"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-h1440186.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-h1440186.fits",
+            "p2mass-atlas-990502s-h1440186_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_40",
+          "id": "ID000039",
+          "parents": [],
+          "children": [
+            "ID000045",
+            "ID000052",
+            "ID000053",
+            "ID000062"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-h1420198.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-h1420198.fits",
+            "p2mass-atlas-990502s-h1420198_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_41",
+          "id": "ID000040",
+          "parents": [],
+          "children": [
+            "ID000046",
+            "ID000047",
+            "ID000049",
+            "ID000052",
+            "ID000054",
+            "ID000063"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-h1420186.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-h1420186.fits",
+            "p2mass-atlas-990502s-h1420186_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_42",
+          "id": "ID000041",
+          "parents": [],
+          "children": [
+            "ID000043",
+            "ID000050",
+            "ID000051",
+            "ID000053",
+            "ID000054",
+            "ID000064"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-h1430080.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-h1430080.fits",
+            "p2mass-atlas-990502s-h1430080_area.fits"
+          ]
+        },
+        {
+          "name": "mDiffFit_43",
+          "id": "ID000042",
+          "parents": [
+            "ID000034",
+            "ID000038"
+          ],
+          "children": [
+            "ID000055"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1440198.fits",
+            "p2mass-atlas-990502s-h1440198_area.fits",
+            "p2mass-atlas-990502s-h1440186.fits",
+            "p2mass-atlas-990502s-h1440186_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "2-fit.000001.000005.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_44",
+          "id": "ID000043",
+          "parents": [
+            "ID000034",
+            "ID000041"
+          ],
+          "children": [
+            "ID000055"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1440198.fits",
+            "p2mass-atlas-990502s-h1440198_area.fits",
+            "p2mass-atlas-990502s-h1430080.fits",
+            "p2mass-atlas-990502s-h1430080_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "2-fit.000001.000008.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_45",
+          "id": "ID000044",
+          "parents": [
+            "ID000035",
+            "ID000036"
+          ],
+          "children": [
+            "ID000055"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1350080.fits",
+            "p2mass-atlas-990502s-h1350080_area.fits",
+            "p2mass-atlas-990502s-h1350092.fits",
+            "p2mass-atlas-990502s-h1350092_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "2-fit.000002.000003.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_46",
+          "id": "ID000045",
+          "parents": [
+            "ID000035",
+            "ID000039"
+          ],
+          "children": [
+            "ID000055"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1350080.fits",
+            "p2mass-atlas-990502s-h1350080_area.fits",
+            "p2mass-atlas-990502s-h1420198.fits",
+            "p2mass-atlas-990502s-h1420198_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "2-fit.000002.000006.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_47",
+          "id": "ID000046",
+          "parents": [
+            "ID000035",
+            "ID000040"
+          ],
+          "children": [
+            "ID000055"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1350080.fits",
+            "p2mass-atlas-990502s-h1350080_area.fits",
+            "p2mass-atlas-990502s-h1420186.fits",
+            "p2mass-atlas-990502s-h1420186_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "2-fit.000002.000007.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_48",
+          "id": "ID000047",
+          "parents": [
+            "ID000036",
+            "ID000040"
+          ],
+          "children": [
+            "ID000055"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1350092.fits",
+            "p2mass-atlas-990502s-h1350092_area.fits",
+            "p2mass-atlas-990502s-h1420186.fits",
+            "p2mass-atlas-990502s-h1420186_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "2-fit.000003.000007.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_49",
+          "id": "ID000048",
+          "parents": [
+            "ID000037",
+            "ID000038"
+          ],
+          "children": [
+            "ID000055"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1430092.fits",
+            "p2mass-atlas-990502s-h1430092_area.fits",
+            "p2mass-atlas-990502s-h1440186.fits",
+            "p2mass-atlas-990502s-h1440186_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "2-fit.000004.000005.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_50",
+          "id": "ID000049",
+          "parents": [
+            "ID000037",
+            "ID000040"
+          ],
+          "children": [
+            "ID000055"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1430092.fits",
+            "p2mass-atlas-990502s-h1430092_area.fits",
+            "p2mass-atlas-990502s-h1420186.fits",
+            "p2mass-atlas-990502s-h1420186_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "2-fit.000004.000007.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_51",
+          "id": "ID000050",
+          "parents": [
+            "ID000037",
+            "ID000041"
+          ],
+          "children": [
+            "ID000055"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1430092.fits",
+            "p2mass-atlas-990502s-h1430092_area.fits",
+            "p2mass-atlas-990502s-h1430080.fits",
+            "p2mass-atlas-990502s-h1430080_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "2-fit.000004.000008.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_52",
+          "id": "ID000051",
+          "parents": [
+            "ID000038",
+            "ID000041"
+          ],
+          "children": [
+            "ID000055"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1440186.fits",
+            "p2mass-atlas-990502s-h1440186_area.fits",
+            "p2mass-atlas-990502s-h1430080.fits",
+            "p2mass-atlas-990502s-h1430080_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "2-fit.000005.000008.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_53",
+          "id": "ID000052",
+          "parents": [
+            "ID000039",
+            "ID000040"
+          ],
+          "children": [
+            "ID000055"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1420198.fits",
+            "p2mass-atlas-990502s-h1420198_area.fits",
+            "p2mass-atlas-990502s-h1420186.fits",
+            "p2mass-atlas-990502s-h1420186_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "2-fit.000006.000007.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_54",
+          "id": "ID000053",
+          "parents": [
+            "ID000039",
+            "ID000041"
+          ],
+          "children": [
+            "ID000055"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1420198.fits",
+            "p2mass-atlas-990502s-h1420198_area.fits",
+            "p2mass-atlas-990502s-h1430080.fits",
+            "p2mass-atlas-990502s-h1430080_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "2-fit.000006.000008.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_55",
+          "id": "ID000054",
+          "parents": [
+            "ID000040",
+            "ID000041"
+          ],
+          "children": [
+            "ID000055"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1420186.fits",
+            "p2mass-atlas-990502s-h1420186_area.fits",
+            "p2mass-atlas-990502s-h1430080.fits",
+            "p2mass-atlas-990502s-h1430080_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "2-fit.000007.000008.txt"
+          ]
+        },
+        {
+          "name": "mConcatFit_56",
+          "id": "ID000055",
+          "parents": [
+            "ID000042",
+            "ID000043",
+            "ID000044",
+            "ID000045",
+            "ID000046",
+            "ID000047",
+            "ID000048",
+            "ID000049",
+            "ID000050",
+            "ID000051",
+            "ID000052",
+            "ID000053",
+            "ID000054"
+          ],
+          "children": [
+            "ID000056"
+          ],
+          "inputFiles": [
+            "2-stat.tbl",
+            "2-fit.000001.000005.txt",
+            "2-fit.000001.000008.txt",
+            "2-fit.000002.000003.txt",
+            "2-fit.000002.000006.txt",
+            "2-fit.000002.000007.txt",
+            "2-fit.000003.000007.txt",
+            "2-fit.000004.000005.txt",
+            "2-fit.000004.000007.txt",
+            "2-fit.000004.000008.txt",
+            "2-fit.000005.000008.txt",
+            "2-fit.000006.000007.txt",
+            "2-fit.000006.000008.txt",
+            "2-fit.000007.000008.txt"
+          ],
+          "outputFiles": [
+            "2-fits.tbl"
+          ]
+        },
+        {
+          "name": "mBgModel_57",
+          "id": "ID000056",
+          "parents": [
+            "ID000055"
+          ],
+          "children": [
+            "ID000057",
+            "ID000058",
+            "ID000059",
+            "ID000060",
+            "ID000061",
+            "ID000062",
+            "ID000063",
+            "ID000064"
+          ],
+          "inputFiles": [
+            "2-images.tbl",
+            "2-fits.tbl"
+          ],
+          "outputFiles": [
+            "2-corrections.tbl"
+          ]
+        },
+        {
+          "name": "mBackground_58",
+          "id": "ID000057",
+          "parents": [
+            "ID000034",
+            "ID000056"
+          ],
+          "children": [
+            "ID000065",
+            "ID000066"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1440198.fits",
+            "p2mass-atlas-990502s-h1440198_area.fits",
+            "2-projected.tbl",
+            "2-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-h1440198.fits",
+            "c2mass-atlas-990502s-h1440198_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_59",
+          "id": "ID000058",
+          "parents": [
+            "ID000035",
+            "ID000056"
+          ],
+          "children": [
+            "ID000065",
+            "ID000066"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1350080.fits",
+            "p2mass-atlas-990502s-h1350080_area.fits",
+            "2-projected.tbl",
+            "2-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-h1350080.fits",
+            "c2mass-atlas-990502s-h1350080_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_60",
+          "id": "ID000059",
+          "parents": [
+            "ID000036",
+            "ID000056"
+          ],
+          "children": [
+            "ID000065",
+            "ID000066"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1350092.fits",
+            "p2mass-atlas-990502s-h1350092_area.fits",
+            "2-projected.tbl",
+            "2-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-h1350092.fits",
+            "c2mass-atlas-990502s-h1350092_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_61",
+          "id": "ID000060",
+          "parents": [
+            "ID000037",
+            "ID000056"
+          ],
+          "children": [
+            "ID000065",
+            "ID000066"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1430092.fits",
+            "p2mass-atlas-990502s-h1430092_area.fits",
+            "2-projected.tbl",
+            "2-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-h1430092.fits",
+            "c2mass-atlas-990502s-h1430092_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_62",
+          "id": "ID000061",
+          "parents": [
+            "ID000038",
+            "ID000056"
+          ],
+          "children": [
+            "ID000065",
+            "ID000066"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1440186.fits",
+            "p2mass-atlas-990502s-h1440186_area.fits",
+            "2-projected.tbl",
+            "2-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-h1440186.fits",
+            "c2mass-atlas-990502s-h1440186_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_63",
+          "id": "ID000062",
+          "parents": [
+            "ID000039",
+            "ID000056"
+          ],
+          "children": [
+            "ID000065",
+            "ID000066"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1420198.fits",
+            "p2mass-atlas-990502s-h1420198_area.fits",
+            "2-projected.tbl",
+            "2-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-h1420198.fits",
+            "c2mass-atlas-990502s-h1420198_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_64",
+          "id": "ID000063",
+          "parents": [
+            "ID000040",
+            "ID000056"
+          ],
+          "children": [
+            "ID000065",
+            "ID000066"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1420186.fits",
+            "p2mass-atlas-990502s-h1420186_area.fits",
+            "2-projected.tbl",
+            "2-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-h1420186.fits",
+            "c2mass-atlas-990502s-h1420186_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_65",
+          "id": "ID000064",
+          "parents": [
+            "ID000041",
+            "ID000056"
+          ],
+          "children": [
+            "ID000065",
+            "ID000066"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-h1430080.fits",
+            "p2mass-atlas-990502s-h1430080_area.fits",
+            "2-projected.tbl",
+            "2-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-h1430080.fits",
+            "c2mass-atlas-990502s-h1430080_area.fits"
+          ]
+        },
+        {
+          "name": "mImgtbl_66",
+          "id": "ID000065",
+          "parents": [
+            "ID000057",
+            "ID000058",
+            "ID000059",
+            "ID000060",
+            "ID000061",
+            "ID000062",
+            "ID000063",
+            "ID000064"
+          ],
+          "children": [
+            "ID000066"
+          ],
+          "inputFiles": [
+            "2-corrected.tbl",
+            "c2mass-atlas-990502s-h1440198.fits",
+            "c2mass-atlas-990502s-h1350080.fits",
+            "c2mass-atlas-990502s-h1350092.fits",
+            "c2mass-atlas-990502s-h1430092.fits",
+            "c2mass-atlas-990502s-h1440186.fits",
+            "c2mass-atlas-990502s-h1420198.fits",
+            "c2mass-atlas-990502s-h1420186.fits",
+            "c2mass-atlas-990502s-h1430080.fits"
+          ],
+          "outputFiles": [
+            "2-updated-corrected.tbl"
+          ]
+        },
+        {
+          "name": "mAdd_67",
+          "id": "ID000066",
+          "parents": [
+            "ID000065",
+            "ID000057",
+            "ID000058",
+            "ID000059",
+            "ID000060",
+            "ID000061",
+            "ID000062",
+            "ID000063",
+            "ID000064"
+          ],
+          "children": [
+            "ID000067",
+            "ID000102"
+          ],
+          "inputFiles": [
+            "2-updated-corrected.tbl",
+            "region.hdr",
+            "c2mass-atlas-990502s-h1440198.fits",
+            "c2mass-atlas-990502s-h1440198_area.fits",
+            "c2mass-atlas-990502s-h1350080.fits",
+            "c2mass-atlas-990502s-h1350080_area.fits",
+            "c2mass-atlas-990502s-h1350092.fits",
+            "c2mass-atlas-990502s-h1350092_area.fits",
+            "c2mass-atlas-990502s-h1430092.fits",
+            "c2mass-atlas-990502s-h1430092_area.fits",
+            "c2mass-atlas-990502s-h1440186.fits",
+            "c2mass-atlas-990502s-h1440186_area.fits",
+            "c2mass-atlas-990502s-h1420198.fits",
+            "c2mass-atlas-990502s-h1420198_area.fits",
+            "c2mass-atlas-990502s-h1420186.fits",
+            "c2mass-atlas-990502s-h1420186_area.fits",
+            "c2mass-atlas-990502s-h1430080.fits",
+            "c2mass-atlas-990502s-h1430080_area.fits"
+          ],
+          "outputFiles": [
+            "2-mosaic.fits",
+            "2-mosaic_area.fits"
+          ]
+        },
+        {
+          "name": "mViewer_68",
+          "id": "ID000067",
+          "parents": [
+            "ID000066"
+          ],
+          "children": [],
+          "inputFiles": [
+            "2-mosaic.fits"
+          ],
+          "outputFiles": [
+            "2-mosaic.png"
+          ]
+        },
+        {
+          "name": "mProject_69",
+          "id": "ID000068",
+          "parents": [],
+          "children": [
+            "ID000076",
+            "ID000077",
+            "ID000078",
+            "ID000091"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-k1430092.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-k1430092.fits",
+            "p2mass-atlas-990502s-k1430092_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_70",
+          "id": "ID000069",
+          "parents": [],
+          "children": [
+            "ID000079",
+            "ID000080",
+            "ID000081",
+            "ID000092"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-k1350080.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-k1350080.fits",
+            "p2mass-atlas-990502s-k1350080_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_71",
+          "id": "ID000070",
+          "parents": [],
+          "children": [
+            "ID000076",
+            "ID000082",
+            "ID000083",
+            "ID000084",
+            "ID000085",
+            "ID000093"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-k1430080.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-k1430080.fits",
+            "p2mass-atlas-990502s-k1430080_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_72",
+          "id": "ID000071",
+          "parents": [],
+          "children": [
+            "ID000077",
+            "ID000082",
+            "ID000086",
+            "ID000094"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-k1440186.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-k1440186.fits",
+            "p2mass-atlas-990502s-k1440186_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_73",
+          "id": "ID000072",
+          "parents": [],
+          "children": [
+            "ID000083",
+            "ID000086",
+            "ID000095"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-k1440198.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-k1440198.fits",
+            "p2mass-atlas-990502s-k1440198_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_74",
+          "id": "ID000073",
+          "parents": [],
+          "children": [
+            "ID000078",
+            "ID000079",
+            "ID000084",
+            "ID000087",
+            "ID000088",
+            "ID000096"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-k1420186.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-k1420186.fits",
+            "p2mass-atlas-990502s-k1420186_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_75",
+          "id": "ID000074",
+          "parents": [],
+          "children": [
+            "ID000080",
+            "ID000085",
+            "ID000087",
+            "ID000097"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-k1420198.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-k1420198.fits",
+            "p2mass-atlas-990502s-k1420198_area.fits"
+          ]
+        },
+        {
+          "name": "mProject_76",
+          "id": "ID000075",
+          "parents": [],
+          "children": [
+            "ID000081",
+            "ID000088",
+            "ID000098"
+          ],
+          "inputFiles": [
+            "region-oversized.hdr",
+            "2mass-atlas-990502s-k1350092.fits"
+          ],
+          "outputFiles": [
+            "p2mass-atlas-990502s-k1350092.fits",
+            "p2mass-atlas-990502s-k1350092_area.fits"
+          ]
+        },
+        {
+          "name": "mDiffFit_77",
+          "id": "ID000076",
+          "parents": [
+            "ID000068",
+            "ID000070"
+          ],
+          "children": [
+            "ID000089"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1430092.fits",
+            "p2mass-atlas-990502s-k1430092_area.fits",
+            "p2mass-atlas-990502s-k1430080.fits",
+            "p2mass-atlas-990502s-k1430080_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "3-fit.000001.000003.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_78",
+          "id": "ID000077",
+          "parents": [
+            "ID000068",
+            "ID000071"
+          ],
+          "children": [
+            "ID000089"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1430092.fits",
+            "p2mass-atlas-990502s-k1430092_area.fits",
+            "p2mass-atlas-990502s-k1440186.fits",
+            "p2mass-atlas-990502s-k1440186_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "3-fit.000001.000004.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_79",
+          "id": "ID000078",
+          "parents": [
+            "ID000068",
+            "ID000073"
+          ],
+          "children": [
+            "ID000089"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1430092.fits",
+            "p2mass-atlas-990502s-k1430092_area.fits",
+            "p2mass-atlas-990502s-k1420186.fits",
+            "p2mass-atlas-990502s-k1420186_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "3-fit.000001.000006.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_80",
+          "id": "ID000079",
+          "parents": [
+            "ID000069",
+            "ID000073"
+          ],
+          "children": [
+            "ID000089"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1350080.fits",
+            "p2mass-atlas-990502s-k1350080_area.fits",
+            "p2mass-atlas-990502s-k1420186.fits",
+            "p2mass-atlas-990502s-k1420186_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "3-fit.000002.000006.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_81",
+          "id": "ID000080",
+          "parents": [
+            "ID000069",
+            "ID000074"
+          ],
+          "children": [
+            "ID000089"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1350080.fits",
+            "p2mass-atlas-990502s-k1350080_area.fits",
+            "p2mass-atlas-990502s-k1420198.fits",
+            "p2mass-atlas-990502s-k1420198_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "3-fit.000002.000007.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_82",
+          "id": "ID000081",
+          "parents": [
+            "ID000069",
+            "ID000075"
+          ],
+          "children": [
+            "ID000089"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1350080.fits",
+            "p2mass-atlas-990502s-k1350080_area.fits",
+            "p2mass-atlas-990502s-k1350092.fits",
+            "p2mass-atlas-990502s-k1350092_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "3-fit.000002.000008.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_83",
+          "id": "ID000082",
+          "parents": [
+            "ID000070",
+            "ID000071"
+          ],
+          "children": [
+            "ID000089"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1430080.fits",
+            "p2mass-atlas-990502s-k1430080_area.fits",
+            "p2mass-atlas-990502s-k1440186.fits",
+            "p2mass-atlas-990502s-k1440186_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "3-fit.000003.000004.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_84",
+          "id": "ID000083",
+          "parents": [
+            "ID000070",
+            "ID000072"
+          ],
+          "children": [
+            "ID000089"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1430080.fits",
+            "p2mass-atlas-990502s-k1430080_area.fits",
+            "p2mass-atlas-990502s-k1440198.fits",
+            "p2mass-atlas-990502s-k1440198_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "3-fit.000003.000005.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_85",
+          "id": "ID000084",
+          "parents": [
+            "ID000070",
+            "ID000073"
+          ],
+          "children": [
+            "ID000089"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1430080.fits",
+            "p2mass-atlas-990502s-k1430080_area.fits",
+            "p2mass-atlas-990502s-k1420186.fits",
+            "p2mass-atlas-990502s-k1420186_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "3-fit.000003.000006.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_86",
+          "id": "ID000085",
+          "parents": [
+            "ID000070",
+            "ID000074"
+          ],
+          "children": [
+            "ID000089"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1430080.fits",
+            "p2mass-atlas-990502s-k1430080_area.fits",
+            "p2mass-atlas-990502s-k1420198.fits",
+            "p2mass-atlas-990502s-k1420198_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "3-fit.000003.000007.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_87",
+          "id": "ID000086",
+          "parents": [
+            "ID000071",
+            "ID000072"
+          ],
+          "children": [
+            "ID000089"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1440186.fits",
+            "p2mass-atlas-990502s-k1440186_area.fits",
+            "p2mass-atlas-990502s-k1440198.fits",
+            "p2mass-atlas-990502s-k1440198_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "3-fit.000004.000005.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_88",
+          "id": "ID000087",
+          "parents": [
+            "ID000073",
+            "ID000074"
+          ],
+          "children": [
+            "ID000089"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1420186.fits",
+            "p2mass-atlas-990502s-k1420186_area.fits",
+            "p2mass-atlas-990502s-k1420198.fits",
+            "p2mass-atlas-990502s-k1420198_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "3-fit.000006.000007.txt"
+          ]
+        },
+        {
+          "name": "mDiffFit_89",
+          "id": "ID000088",
+          "parents": [
+            "ID000073",
+            "ID000075"
+          ],
+          "children": [
+            "ID000089"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1420186.fits",
+            "p2mass-atlas-990502s-k1420186_area.fits",
+            "p2mass-atlas-990502s-k1350092.fits",
+            "p2mass-atlas-990502s-k1350092_area.fits",
+            "region-oversized.hdr"
+          ],
+          "outputFiles": [
+            "3-fit.000006.000008.txt"
+          ]
+        },
+        {
+          "name": "mConcatFit_90",
+          "id": "ID000089",
+          "parents": [
+            "ID000076",
+            "ID000077",
+            "ID000078",
+            "ID000079",
+            "ID000080",
+            "ID000081",
+            "ID000082",
+            "ID000083",
+            "ID000084",
+            "ID000085",
+            "ID000086",
+            "ID000087",
+            "ID000088"
+          ],
+          "children": [
+            "ID000090"
+          ],
+          "inputFiles": [
+            "3-stat.tbl",
+            "3-fit.000001.000003.txt",
+            "3-fit.000001.000004.txt",
+            "3-fit.000001.000006.txt",
+            "3-fit.000002.000006.txt",
+            "3-fit.000002.000007.txt",
+            "3-fit.000002.000008.txt",
+            "3-fit.000003.000004.txt",
+            "3-fit.000003.000005.txt",
+            "3-fit.000003.000006.txt",
+            "3-fit.000003.000007.txt",
+            "3-fit.000004.000005.txt",
+            "3-fit.000006.000007.txt",
+            "3-fit.000006.000008.txt"
+          ],
+          "outputFiles": [
+            "3-fits.tbl"
+          ]
+        },
+        {
+          "name": "mBgModel_91",
+          "id": "ID000090",
+          "parents": [
+            "ID000089"
+          ],
+          "children": [
+            "ID000091",
+            "ID000092",
+            "ID000093",
+            "ID000094",
+            "ID000095",
+            "ID000096",
+            "ID000097",
+            "ID000098"
+          ],
+          "inputFiles": [
+            "3-images.tbl",
+            "3-fits.tbl"
+          ],
+          "outputFiles": [
+            "3-corrections.tbl"
+          ]
+        },
+        {
+          "name": "mBackground_92",
+          "id": "ID000091",
+          "parents": [
+            "ID000068",
+            "ID000090"
+          ],
+          "children": [
+            "ID000099",
+            "ID000100"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1430092.fits",
+            "p2mass-atlas-990502s-k1430092_area.fits",
+            "3-projected.tbl",
+            "3-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-k1430092.fits",
+            "c2mass-atlas-990502s-k1430092_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_93",
+          "id": "ID000092",
+          "parents": [
+            "ID000069",
+            "ID000090"
+          ],
+          "children": [
+            "ID000099",
+            "ID000100"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1350080.fits",
+            "p2mass-atlas-990502s-k1350080_area.fits",
+            "3-projected.tbl",
+            "3-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-k1350080.fits",
+            "c2mass-atlas-990502s-k1350080_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_94",
+          "id": "ID000093",
+          "parents": [
+            "ID000070",
+            "ID000090"
+          ],
+          "children": [
+            "ID000099",
+            "ID000100"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1430080.fits",
+            "p2mass-atlas-990502s-k1430080_area.fits",
+            "3-projected.tbl",
+            "3-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-k1430080.fits",
+            "c2mass-atlas-990502s-k1430080_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_95",
+          "id": "ID000094",
+          "parents": [
+            "ID000071",
+            "ID000090"
+          ],
+          "children": [
+            "ID000099",
+            "ID000100"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1440186.fits",
+            "p2mass-atlas-990502s-k1440186_area.fits",
+            "3-projected.tbl",
+            "3-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-k1440186.fits",
+            "c2mass-atlas-990502s-k1440186_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_96",
+          "id": "ID000095",
+          "parents": [
+            "ID000072",
+            "ID000090"
+          ],
+          "children": [
+            "ID000099",
+            "ID000100"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1440198.fits",
+            "p2mass-atlas-990502s-k1440198_area.fits",
+            "3-projected.tbl",
+            "3-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-k1440198.fits",
+            "c2mass-atlas-990502s-k1440198_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_97",
+          "id": "ID000096",
+          "parents": [
+            "ID000073",
+            "ID000090"
+          ],
+          "children": [
+            "ID000099",
+            "ID000100"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1420186.fits",
+            "p2mass-atlas-990502s-k1420186_area.fits",
+            "3-projected.tbl",
+            "3-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-k1420186.fits",
+            "c2mass-atlas-990502s-k1420186_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_98",
+          "id": "ID000097",
+          "parents": [
+            "ID000074",
+            "ID000090"
+          ],
+          "children": [
+            "ID000099",
+            "ID000100"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1420198.fits",
+            "p2mass-atlas-990502s-k1420198_area.fits",
+            "3-projected.tbl",
+            "3-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-k1420198.fits",
+            "c2mass-atlas-990502s-k1420198_area.fits"
+          ]
+        },
+        {
+          "name": "mBackground_99",
+          "id": "ID000098",
+          "parents": [
+            "ID000075",
+            "ID000090"
+          ],
+          "children": [
+            "ID000099",
+            "ID000100"
+          ],
+          "inputFiles": [
+            "p2mass-atlas-990502s-k1350092.fits",
+            "p2mass-atlas-990502s-k1350092_area.fits",
+            "3-projected.tbl",
+            "3-corrections.tbl"
+          ],
+          "outputFiles": [
+            "c2mass-atlas-990502s-k1350092.fits",
+            "c2mass-atlas-990502s-k1350092_area.fits"
+          ]
+        },
+        {
+          "name": "mImgtbl_100",
+          "id": "ID000099",
+          "parents": [
+            "ID000091",
+            "ID000092",
+            "ID000093",
+            "ID000094",
+            "ID000095",
+            "ID000096",
+            "ID000097",
+            "ID000098"
+          ],
+          "children": [
+            "ID000100"
+          ],
+          "inputFiles": [
+            "3-corrected.tbl",
+            "c2mass-atlas-990502s-k1430092.fits",
+            "c2mass-atlas-990502s-k1350080.fits",
+            "c2mass-atlas-990502s-k1430080.fits",
+            "c2mass-atlas-990502s-k1440186.fits",
+            "c2mass-atlas-990502s-k1440198.fits",
+            "c2mass-atlas-990502s-k1420186.fits",
+            "c2mass-atlas-990502s-k1420198.fits",
+            "c2mass-atlas-990502s-k1350092.fits"
+          ],
+          "outputFiles": [
+            "3-updated-corrected.tbl"
+          ]
+        },
+        {
+          "name": "mAdd_101",
+          "id": "ID000100",
+          "parents": [
+            "ID000099",
+            "ID000091",
+            "ID000092",
+            "ID000093",
+            "ID000094",
+            "ID000095",
+            "ID000096",
+            "ID000097",
+            "ID000098"
+          ],
+          "children": [
+            "ID000101",
+            "ID000102"
+          ],
+          "inputFiles": [
+            "3-updated-corrected.tbl",
+            "region.hdr",
+            "c2mass-atlas-990502s-k1430092.fits",
+            "c2mass-atlas-990502s-k1430092_area.fits",
+            "c2mass-atlas-990502s-k1350080.fits",
+            "c2mass-atlas-990502s-k1350080_area.fits",
+            "c2mass-atlas-990502s-k1430080.fits",
+            "c2mass-atlas-990502s-k1430080_area.fits",
+            "c2mass-atlas-990502s-k1440186.fits",
+            "c2mass-atlas-990502s-k1440186_area.fits",
+            "c2mass-atlas-990502s-k1440198.fits",
+            "c2mass-atlas-990502s-k1440198_area.fits",
+            "c2mass-atlas-990502s-k1420186.fits",
+            "c2mass-atlas-990502s-k1420186_area.fits",
+            "c2mass-atlas-990502s-k1420198.fits",
+            "c2mass-atlas-990502s-k1420198_area.fits",
+            "c2mass-atlas-990502s-k1350092.fits",
+            "c2mass-atlas-990502s-k1350092_area.fits"
+          ],
+          "outputFiles": [
+            "3-mosaic.fits",
+            "3-mosaic_area.fits"
+          ]
+        },
+        {
+          "name": "mViewer_102",
+          "id": "ID000101",
+          "parents": [
+            "ID000100"
+          ],
+          "children": [],
+          "inputFiles": [
+            "3-mosaic.fits"
+          ],
+          "outputFiles": [
+            "3-mosaic.png"
+          ]
+        },
+        {
+          "name": "mViewer_103",
+          "id": "ID000102",
+          "parents": [
+            "ID000032",
+            "ID000066",
+            "ID000100"
+          ],
+          "children": [],
+          "inputFiles": [
+            "1-mosaic.fits",
+            "2-mosaic.fits",
+            "3-mosaic.fits"
+          ],
+          "outputFiles": [
+            "mosaic-color.png"
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "region.hdr",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "region-oversized.hdr",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-images.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-raw.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-projected.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-corrected.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-stat.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-j1420198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-j1420198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-j1420198_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-j1350092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-j1350092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-j1350092_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-j1420186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-j1420186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-j1420186_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-j1430080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-j1430080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-j1430080_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-j1440198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-j1440198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-j1440198_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-j1350080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-j1350080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-j1350080_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-j1430092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-j1430092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-j1430092_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-j1440186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-j1440186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-j1440186_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-fit.000001.000003.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-diff.000001.000003.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-fit.000001.000004.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-diff.000001.000004.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-fit.000001.000006.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-diff.000001.000006.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-fit.000002.000003.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-diff.000002.000003.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-fit.000002.000006.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-diff.000002.000006.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-fit.000003.000004.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-diff.000003.000004.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-fit.000003.000006.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-diff.000003.000006.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-fit.000003.000007.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-diff.000003.000007.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-fit.000004.000005.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-diff.000004.000005.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-fit.000004.000007.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-diff.000004.000007.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-fit.000004.000008.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-diff.000004.000008.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-fit.000005.000008.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-diff.000005.000008.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-fit.000007.000008.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-diff.000007.000008.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-fits.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-corrections.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-j1420198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-j1420198_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-j1350092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-j1350092_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-j1420186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-j1420186_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-j1430080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-j1430080_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-j1440198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-j1440198_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-j1350080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-j1350080_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-j1430092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-j1430092_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-j1440186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-j1440186_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-updated-corrected.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-mosaic.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-mosaic_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "1-mosaic.png",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-images.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-raw.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-projected.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-corrected.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-stat.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-h1440198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-h1440198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-h1440198_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-h1350080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-h1350080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-h1350080_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-h1350092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-h1350092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-h1350092_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-h1430092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-h1430092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-h1430092_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-h1440186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-h1440186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-h1440186_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-h1420198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-h1420198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-h1420198_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-h1420186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-h1420186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-h1420186_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-h1430080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-h1430080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-h1430080_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-fit.000001.000005.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-diff.000001.000005.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-fit.000001.000008.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-diff.000001.000008.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-fit.000002.000003.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-diff.000002.000003.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-fit.000002.000006.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-diff.000002.000006.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-fit.000002.000007.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-diff.000002.000007.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-fit.000003.000007.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-diff.000003.000007.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-fit.000004.000005.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-diff.000004.000005.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-fit.000004.000007.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-diff.000004.000007.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-fit.000004.000008.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-diff.000004.000008.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-fit.000005.000008.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-diff.000005.000008.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-fit.000006.000007.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-diff.000006.000007.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-fit.000006.000008.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-diff.000006.000008.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-fit.000007.000008.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-diff.000007.000008.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-fits.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-corrections.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-h1440198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-h1440198_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-h1350080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-h1350080_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-h1350092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-h1350092_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-h1430092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-h1430092_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-h1440186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-h1440186_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-h1420198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-h1420198_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-h1420186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-h1420186_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-h1430080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-h1430080_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-updated-corrected.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-mosaic.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-mosaic_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2-mosaic.png",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-images.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-raw.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-projected.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-corrected.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-stat.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-k1430092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-k1430092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-k1430092_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-k1350080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-k1350080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-k1350080_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-k1430080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-k1430080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-k1430080_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-k1440186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-k1440186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-k1440186_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-k1440198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-k1440198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-k1440198_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-k1420186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-k1420186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-k1420186_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-k1420198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-k1420198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-k1420198_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "2mass-atlas-990502s-k1350092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-k1350092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "p2mass-atlas-990502s-k1350092_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-fit.000001.000003.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-diff.000001.000003.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-fit.000001.000004.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-diff.000001.000004.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-fit.000001.000006.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-diff.000001.000006.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-fit.000002.000006.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-diff.000002.000006.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-fit.000002.000007.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-diff.000002.000007.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-fit.000002.000008.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-diff.000002.000008.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-fit.000003.000004.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-diff.000003.000004.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-fit.000003.000005.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-diff.000003.000005.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-fit.000003.000006.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-diff.000003.000006.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-fit.000003.000007.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-diff.000003.000007.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-fit.000004.000005.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-diff.000004.000005.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-fit.000006.000007.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-diff.000006.000007.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-fit.000006.000008.txt",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-diff.000006.000008.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-fits.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-corrections.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-k1430092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-k1430092_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-k1350080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-k1350080_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-k1430080.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-k1430080_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-k1440186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-k1440186_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-k1440198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-k1440198_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-k1420186.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-k1420186_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-k1420198.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-k1420198_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-k1350092.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "c2mass-atlas-990502s-k1350092_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-updated-corrected.tbl",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-mosaic.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-mosaic_area.fits",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "3-mosaic.png",
+          "sizeInBytes": 0
+        },
+        {
+          "id": "mosaic-color.png",
+          "sizeInBytes": 0
+        }
+      ]
+    },
+    "execution": {
+      "makespanInSeconds": 0.0,
+      "executedAt": "2025-12-03T08:16:36.176896Z",
+      "tasks": [
+        {
+          "id": "ID000000",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000001",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000002",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000003",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000004",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000005",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000006",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000007",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000008",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000009",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000010",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000011",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000012",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000013",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000014",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000015",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000016",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000017",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000018",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000019",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000020",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000021",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000022",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000023",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000024",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000025",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000026",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000027",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000028",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000029",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000030",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000031",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000032",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000033",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000034",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000035",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000036",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000037",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000038",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000039",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000040",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000041",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000042",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000043",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000044",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000045",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000046",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000047",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000048",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000049",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000050",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000051",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000052",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000053",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000054",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000055",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000056",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000057",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000058",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000059",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000060",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000061",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000062",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000063",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000064",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000065",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000066",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000067",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000068",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000069",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000070",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000071",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000072",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000073",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000074",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000075",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000076",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000077",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000078",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000079",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000080",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000081",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000082",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000083",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000084",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000085",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000086",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000087",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000088",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000089",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000090",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000091",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000092",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000093",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000094",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000095",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000096",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000097",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000098",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000099",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000100",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000101",
+          "runtimeInSeconds": 0.0
+        },
+        {
+          "id": "ID000102",
+          "runtimeInSeconds": 0.0
+        }
+      ],
+      "machines": [
+        {
+          "nodeName": "montage-generator",
+          "cpu": {
+            "count": 1,
+            "speed": 0
+          }
+        }
+      ]
+    }
+  }
+}

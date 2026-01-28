@@ -1,0 +1,15 @@
+| cntr1 | cntr2 |                             plus |                            minus |         diff             |
+| int   | int   |                             char |                             char |         char             |
+       1       3 2mass-atlas-990502s-k1430092.fits  2mass-atlas-990502s-k1430080.fits  diff.000001.000003.fits
+       1       4 2mass-atlas-990502s-k1430092.fits  2mass-atlas-990502s-k1440186.fits  diff.000001.000004.fits
+       1       6 2mass-atlas-990502s-k1430092.fits  2mass-atlas-990502s-k1420186.fits  diff.000001.000006.fits
+       2       6 2mass-atlas-990502s-k1350080.fits  2mass-atlas-990502s-k1420186.fits  diff.000002.000006.fits
+       2       7 2mass-atlas-990502s-k1350080.fits  2mass-atlas-990502s-k1420198.fits  diff.000002.000007.fits
+       2       8 2mass-atlas-990502s-k1350080.fits  2mass-atlas-990502s-k1350092.fits  diff.000002.000008.fits
+       3       4 2mass-atlas-990502s-k1430080.fits  2mass-atlas-990502s-k1440186.fits  diff.000003.000004.fits
+       3       5 2mass-atlas-990502s-k1430080.fits  2mass-atlas-990502s-k1440198.fits  diff.000003.000005.fits
+       3       6 2mass-atlas-990502s-k1430080.fits  2mass-atlas-990502s-k1420186.fits  diff.000003.000006.fits
+       3       7 2mass-atlas-990502s-k1430080.fits  2mass-atlas-990502s-k1420198.fits  diff.000003.000007.fits
+       4       5 2mass-atlas-990502s-k1440186.fits  2mass-atlas-990502s-k1440198.fits  diff.000004.000005.fits
+       6       7 2mass-atlas-990502s-k1420186.fits  2mass-atlas-990502s-k1420198.fits  diff.000006.000007.fits
+       6       8 2mass-atlas-990502s-k1420186.fits  2mass-atlas-990502s-k1350092.fits  diff.000006.000008.fits

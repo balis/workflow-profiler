@@ -1,0 +1,74 @@
+======================================================================
+Montage Workflow Information
+======================================================================
+
+Generated: 2025-12-03 08:16:39 UTC
+Generator: Montage MCP Server v1.2.0
+
+Generation Parameters
+----------------------------------------------------------------------
+  Center:         M17
+  Size:           0.2 degrees
+  Bands:          2mass:j:red, 2mass:h:green, 2mass:k:blue
+  Formats:        HyperFlow, WfFormat
+
+Workflow Statistics
+----------------------------------------------------------------------
+  Total Tasks:    103
+  Total Files:    234
+  Input Files:    41
+  Output Files:   10
+
+Tasks by Executable
+----------------------------------------------------------------------
+  mDiffFit               39 tasks
+  mProject               24 tasks
+  mBackground            24 tasks
+  mViewer                 4 tasks
+  mConcatFit              3 tasks
+  mBgModel                3 tasks
+  mImgtbl                 3 tasks
+  mAdd                    3 tasks
+
+Generated Files
+----------------------------------------------------------------------
+Workflow Files:
+  - workflow-wfformat.json (92.4 KB)
+  - workflow.json (73.5 KB)
+
+Auxiliary Files: (21 files)
+  - rc.txt              Replica catalog (file locations)
+  - region.hdr          Target region header
+  - region-oversized.hdr Oversized region header
+  - *-raw.tbl           Raw image metadata tables
+  - *-images.tbl        Image catalog tables
+  - *-projected.tbl     Projected image tables
+  - *-corrected.tbl     Background-corrected image tables
+  - *-diffs.tbl         Image difference tables
+  - *-stat.tbl          Image statistics tables
+
+Usage
+----------------------------------------------------------------------
+Execute with HyperFlow:
+  hflow run workflow.json
+
+WfFormat JSON for workflow research and analysis
+  Compatible with WfCommons tools and benchmarks
+
+Workflow Execution
+----------------------------------------------------------------------
+Use the run-workflow.sh script (recommended):
+  cd tests/integration
+  ./run-workflow.sh /path/to/this/workflow/directory
+
+The script will automatically:
+  - Download remote FITS files from rc.txt
+  - Set up Docker Compose with Redis and HyperFlow
+  - Execute the workflow
+  - Clean up containers when done
+
+Or manually download files and run with HyperFlow:
+  python3 download-rc-files.py rc.txt .
+  hflow run workflow.json
+
+======================================================================

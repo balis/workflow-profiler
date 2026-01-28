@@ -1,0 +1,3991 @@
+{
+  "name": "montage",
+  "processes": [
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-j1420198.fits",
+            "p2mass-atlas-990502s-j1420198.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        7
+      ],
+      "outs": [
+        8,
+        9
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-j1350092.fits",
+            "p2mass-atlas-990502s-j1350092.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        10
+      ],
+      "outs": [
+        11,
+        12
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-j1420186.fits",
+            "p2mass-atlas-990502s-j1420186.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        13
+      ],
+      "outs": [
+        14,
+        15
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-j1430080.fits",
+            "p2mass-atlas-990502s-j1430080.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        16
+      ],
+      "outs": [
+        17,
+        18
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-j1440198.fits",
+            "p2mass-atlas-990502s-j1440198.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        19
+      ],
+      "outs": [
+        20,
+        21
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-j1350080.fits",
+            "p2mass-atlas-990502s-j1350080.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        22
+      ],
+      "outs": [
+        23,
+        24
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-j1430092.fits",
+            "p2mass-atlas-990502s-j1430092.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        25
+      ],
+      "outs": [
+        26,
+        27
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-j1440186.fits",
+            "p2mass-atlas-990502s-j1440186.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        28
+      ],
+      "outs": [
+        29,
+        30
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "1-fit.000001.000003.txt",
+            "p2mass-atlas-990502s-j1420198.fits",
+            "p2mass-atlas-990502s-j1420186.fits",
+            "1-diff.000001.000003.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        8,
+        9,
+        14,
+        15,
+        1
+      ],
+      "outs": [
+        31
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "1-fit.000001.000004.txt",
+            "p2mass-atlas-990502s-j1420198.fits",
+            "p2mass-atlas-990502s-j1430080.fits",
+            "1-diff.000001.000004.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        8,
+        9,
+        17,
+        18,
+        1
+      ],
+      "outs": [
+        33
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "1-fit.000001.000006.txt",
+            "p2mass-atlas-990502s-j1420198.fits",
+            "p2mass-atlas-990502s-j1350080.fits",
+            "1-diff.000001.000006.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        8,
+        9,
+        23,
+        24,
+        1
+      ],
+      "outs": [
+        35
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "1-fit.000002.000003.txt",
+            "p2mass-atlas-990502s-j1350092.fits",
+            "p2mass-atlas-990502s-j1420186.fits",
+            "1-diff.000002.000003.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        11,
+        12,
+        14,
+        15,
+        1
+      ],
+      "outs": [
+        37
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "1-fit.000002.000006.txt",
+            "p2mass-atlas-990502s-j1350092.fits",
+            "p2mass-atlas-990502s-j1350080.fits",
+            "1-diff.000002.000006.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        11,
+        12,
+        23,
+        24,
+        1
+      ],
+      "outs": [
+        39
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "1-fit.000003.000004.txt",
+            "p2mass-atlas-990502s-j1420186.fits",
+            "p2mass-atlas-990502s-j1430080.fits",
+            "1-diff.000003.000004.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        14,
+        15,
+        17,
+        18,
+        1
+      ],
+      "outs": [
+        41
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "1-fit.000003.000006.txt",
+            "p2mass-atlas-990502s-j1420186.fits",
+            "p2mass-atlas-990502s-j1350080.fits",
+            "1-diff.000003.000006.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        14,
+        15,
+        23,
+        24,
+        1
+      ],
+      "outs": [
+        43
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "1-fit.000003.000007.txt",
+            "p2mass-atlas-990502s-j1420186.fits",
+            "p2mass-atlas-990502s-j1430092.fits",
+            "1-diff.000003.000007.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        14,
+        15,
+        26,
+        27,
+        1
+      ],
+      "outs": [
+        45
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "1-fit.000004.000005.txt",
+            "p2mass-atlas-990502s-j1430080.fits",
+            "p2mass-atlas-990502s-j1440198.fits",
+            "1-diff.000004.000005.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        17,
+        18,
+        20,
+        21,
+        1
+      ],
+      "outs": [
+        47
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "1-fit.000004.000007.txt",
+            "p2mass-atlas-990502s-j1430080.fits",
+            "p2mass-atlas-990502s-j1430092.fits",
+            "1-diff.000004.000007.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        17,
+        18,
+        26,
+        27,
+        1
+      ],
+      "outs": [
+        49
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "1-fit.000004.000008.txt",
+            "p2mass-atlas-990502s-j1430080.fits",
+            "p2mass-atlas-990502s-j1440186.fits",
+            "1-diff.000004.000008.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        17,
+        18,
+        29,
+        30,
+        1
+      ],
+      "outs": [
+        51
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "1-fit.000005.000008.txt",
+            "p2mass-atlas-990502s-j1440198.fits",
+            "p2mass-atlas-990502s-j1440186.fits",
+            "1-diff.000005.000008.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        20,
+        21,
+        29,
+        30,
+        1
+      ],
+      "outs": [
+        53
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "1-fit.000007.000008.txt",
+            "p2mass-atlas-990502s-j1430092.fits",
+            "p2mass-atlas-990502s-j1440186.fits",
+            "1-diff.000007.000008.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        26,
+        27,
+        29,
+        30,
+        1
+      ],
+      "outs": [
+        55
+      ]
+    },
+    {
+      "name": "mConcatFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mConcatFit",
+          "args": [
+            "1-stat.tbl",
+            "1-fits.tbl",
+            "."
+          ]
+        }
+      },
+      "ins": [
+        6,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55
+      ],
+      "outs": [
+        57
+      ]
+    },
+    {
+      "name": "mBgModel",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBgModel",
+          "args": [
+            "-i",
+            "100000",
+            "1-images.tbl",
+            "1-fits.tbl",
+            "1-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        2,
+        57
+      ],
+      "outs": [
+        58
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-j1420198.fits",
+            "c2mass-atlas-990502s-j1420198.fits",
+            "1-projected.tbl",
+            "1-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        8,
+        9,
+        4,
+        58
+      ],
+      "outs": [
+        59,
+        60
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-j1350092.fits",
+            "c2mass-atlas-990502s-j1350092.fits",
+            "1-projected.tbl",
+            "1-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        11,
+        12,
+        4,
+        58
+      ],
+      "outs": [
+        61,
+        62
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-j1420186.fits",
+            "c2mass-atlas-990502s-j1420186.fits",
+            "1-projected.tbl",
+            "1-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        14,
+        15,
+        4,
+        58
+      ],
+      "outs": [
+        63,
+        64
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-j1430080.fits",
+            "c2mass-atlas-990502s-j1430080.fits",
+            "1-projected.tbl",
+            "1-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        17,
+        18,
+        4,
+        58
+      ],
+      "outs": [
+        65,
+        66
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-j1440198.fits",
+            "c2mass-atlas-990502s-j1440198.fits",
+            "1-projected.tbl",
+            "1-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        20,
+        21,
+        4,
+        58
+      ],
+      "outs": [
+        67,
+        68
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-j1350080.fits",
+            "c2mass-atlas-990502s-j1350080.fits",
+            "1-projected.tbl",
+            "1-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        23,
+        24,
+        4,
+        58
+      ],
+      "outs": [
+        69,
+        70
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-j1430092.fits",
+            "c2mass-atlas-990502s-j1430092.fits",
+            "1-projected.tbl",
+            "1-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        26,
+        27,
+        4,
+        58
+      ],
+      "outs": [
+        71,
+        72
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-j1440186.fits",
+            "c2mass-atlas-990502s-j1440186.fits",
+            "1-projected.tbl",
+            "1-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        29,
+        30,
+        4,
+        58
+      ],
+      "outs": [
+        73,
+        74
+      ]
+    },
+    {
+      "name": "mImgtbl",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mImgtbl",
+          "args": [
+            ".",
+            "-t",
+            "1-corrected.tbl",
+            "1-updated-corrected.tbl"
+          ]
+        }
+      },
+      "ins": [
+        5,
+        59,
+        61,
+        63,
+        65,
+        67,
+        69,
+        71,
+        73
+      ],
+      "outs": [
+        75
+      ]
+    },
+    {
+      "name": "mAdd",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mAdd",
+          "args": [
+            "-e",
+            "1-updated-corrected.tbl",
+            "region.hdr",
+            "1-mosaic.fits"
+          ]
+        }
+      },
+      "ins": [
+        75,
+        0,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "outs": [
+        76,
+        77
+      ]
+    },
+    {
+      "name": "mViewer",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mViewer",
+          "args": [
+            "-ct",
+            "1",
+            "-gray",
+            "1-mosaic.fits",
+            "-1s",
+            "max",
+            "gaussian",
+            "-png",
+            "1-mosaic.png"
+          ]
+        }
+      },
+      "ins": [
+        76
+      ],
+      "outs": [
+        78
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-h1440198.fits",
+            "p2mass-atlas-990502s-h1440198.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        84
+      ],
+      "outs": [
+        85,
+        86
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-h1350080.fits",
+            "p2mass-atlas-990502s-h1350080.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        87
+      ],
+      "outs": [
+        88,
+        89
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-h1350092.fits",
+            "p2mass-atlas-990502s-h1350092.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        90
+      ],
+      "outs": [
+        91,
+        92
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-h1430092.fits",
+            "p2mass-atlas-990502s-h1430092.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        93
+      ],
+      "outs": [
+        94,
+        95
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-h1440186.fits",
+            "p2mass-atlas-990502s-h1440186.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        96
+      ],
+      "outs": [
+        97,
+        98
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-h1420198.fits",
+            "p2mass-atlas-990502s-h1420198.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        99
+      ],
+      "outs": [
+        100,
+        101
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-h1420186.fits",
+            "p2mass-atlas-990502s-h1420186.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        102
+      ],
+      "outs": [
+        103,
+        104
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-h1430080.fits",
+            "p2mass-atlas-990502s-h1430080.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        105
+      ],
+      "outs": [
+        106,
+        107
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "2-fit.000001.000005.txt",
+            "p2mass-atlas-990502s-h1440198.fits",
+            "p2mass-atlas-990502s-h1440186.fits",
+            "2-diff.000001.000005.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        85,
+        86,
+        97,
+        98,
+        1
+      ],
+      "outs": [
+        108
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "2-fit.000001.000008.txt",
+            "p2mass-atlas-990502s-h1440198.fits",
+            "p2mass-atlas-990502s-h1430080.fits",
+            "2-diff.000001.000008.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        85,
+        86,
+        106,
+        107,
+        1
+      ],
+      "outs": [
+        110
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "2-fit.000002.000003.txt",
+            "p2mass-atlas-990502s-h1350080.fits",
+            "p2mass-atlas-990502s-h1350092.fits",
+            "2-diff.000002.000003.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        88,
+        89,
+        91,
+        92,
+        1
+      ],
+      "outs": [
+        112
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "2-fit.000002.000006.txt",
+            "p2mass-atlas-990502s-h1350080.fits",
+            "p2mass-atlas-990502s-h1420198.fits",
+            "2-diff.000002.000006.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        88,
+        89,
+        100,
+        101,
+        1
+      ],
+      "outs": [
+        114
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "2-fit.000002.000007.txt",
+            "p2mass-atlas-990502s-h1350080.fits",
+            "p2mass-atlas-990502s-h1420186.fits",
+            "2-diff.000002.000007.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        88,
+        89,
+        103,
+        104,
+        1
+      ],
+      "outs": [
+        116
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "2-fit.000003.000007.txt",
+            "p2mass-atlas-990502s-h1350092.fits",
+            "p2mass-atlas-990502s-h1420186.fits",
+            "2-diff.000003.000007.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        91,
+        92,
+        103,
+        104,
+        1
+      ],
+      "outs": [
+        118
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "2-fit.000004.000005.txt",
+            "p2mass-atlas-990502s-h1430092.fits",
+            "p2mass-atlas-990502s-h1440186.fits",
+            "2-diff.000004.000005.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        94,
+        95,
+        97,
+        98,
+        1
+      ],
+      "outs": [
+        120
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "2-fit.000004.000007.txt",
+            "p2mass-atlas-990502s-h1430092.fits",
+            "p2mass-atlas-990502s-h1420186.fits",
+            "2-diff.000004.000007.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        94,
+        95,
+        103,
+        104,
+        1
+      ],
+      "outs": [
+        122
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "2-fit.000004.000008.txt",
+            "p2mass-atlas-990502s-h1430092.fits",
+            "p2mass-atlas-990502s-h1430080.fits",
+            "2-diff.000004.000008.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        94,
+        95,
+        106,
+        107,
+        1
+      ],
+      "outs": [
+        124
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "2-fit.000005.000008.txt",
+            "p2mass-atlas-990502s-h1440186.fits",
+            "p2mass-atlas-990502s-h1430080.fits",
+            "2-diff.000005.000008.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        97,
+        98,
+        106,
+        107,
+        1
+      ],
+      "outs": [
+        126
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "2-fit.000006.000007.txt",
+            "p2mass-atlas-990502s-h1420198.fits",
+            "p2mass-atlas-990502s-h1420186.fits",
+            "2-diff.000006.000007.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        100,
+        101,
+        103,
+        104,
+        1
+      ],
+      "outs": [
+        128
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "2-fit.000006.000008.txt",
+            "p2mass-atlas-990502s-h1420198.fits",
+            "p2mass-atlas-990502s-h1430080.fits",
+            "2-diff.000006.000008.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        100,
+        101,
+        106,
+        107,
+        1
+      ],
+      "outs": [
+        130
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "2-fit.000007.000008.txt",
+            "p2mass-atlas-990502s-h1420186.fits",
+            "p2mass-atlas-990502s-h1430080.fits",
+            "2-diff.000007.000008.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        103,
+        104,
+        106,
+        107,
+        1
+      ],
+      "outs": [
+        132
+      ]
+    },
+    {
+      "name": "mConcatFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mConcatFit",
+          "args": [
+            "2-stat.tbl",
+            "2-fits.tbl",
+            "."
+          ]
+        }
+      },
+      "ins": [
+        83,
+        108,
+        110,
+        112,
+        114,
+        116,
+        118,
+        120,
+        122,
+        124,
+        126,
+        128,
+        130,
+        132
+      ],
+      "outs": [
+        134
+      ]
+    },
+    {
+      "name": "mBgModel",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBgModel",
+          "args": [
+            "-i",
+            "100000",
+            "2-images.tbl",
+            "2-fits.tbl",
+            "2-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        79,
+        134
+      ],
+      "outs": [
+        135
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-h1440198.fits",
+            "c2mass-atlas-990502s-h1440198.fits",
+            "2-projected.tbl",
+            "2-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        85,
+        86,
+        81,
+        135
+      ],
+      "outs": [
+        136,
+        137
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-h1350080.fits",
+            "c2mass-atlas-990502s-h1350080.fits",
+            "2-projected.tbl",
+            "2-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        88,
+        89,
+        81,
+        135
+      ],
+      "outs": [
+        138,
+        139
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-h1350092.fits",
+            "c2mass-atlas-990502s-h1350092.fits",
+            "2-projected.tbl",
+            "2-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        91,
+        92,
+        81,
+        135
+      ],
+      "outs": [
+        140,
+        141
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-h1430092.fits",
+            "c2mass-atlas-990502s-h1430092.fits",
+            "2-projected.tbl",
+            "2-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        94,
+        95,
+        81,
+        135
+      ],
+      "outs": [
+        142,
+        143
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-h1440186.fits",
+            "c2mass-atlas-990502s-h1440186.fits",
+            "2-projected.tbl",
+            "2-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        97,
+        98,
+        81,
+        135
+      ],
+      "outs": [
+        144,
+        145
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-h1420198.fits",
+            "c2mass-atlas-990502s-h1420198.fits",
+            "2-projected.tbl",
+            "2-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        100,
+        101,
+        81,
+        135
+      ],
+      "outs": [
+        146,
+        147
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-h1420186.fits",
+            "c2mass-atlas-990502s-h1420186.fits",
+            "2-projected.tbl",
+            "2-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        103,
+        104,
+        81,
+        135
+      ],
+      "outs": [
+        148,
+        149
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-h1430080.fits",
+            "c2mass-atlas-990502s-h1430080.fits",
+            "2-projected.tbl",
+            "2-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        106,
+        107,
+        81,
+        135
+      ],
+      "outs": [
+        150,
+        151
+      ]
+    },
+    {
+      "name": "mImgtbl",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mImgtbl",
+          "args": [
+            ".",
+            "-t",
+            "2-corrected.tbl",
+            "2-updated-corrected.tbl"
+          ]
+        }
+      },
+      "ins": [
+        82,
+        136,
+        138,
+        140,
+        142,
+        144,
+        146,
+        148,
+        150
+      ],
+      "outs": [
+        152
+      ]
+    },
+    {
+      "name": "mAdd",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mAdd",
+          "args": [
+            "-e",
+            "2-updated-corrected.tbl",
+            "region.hdr",
+            "2-mosaic.fits"
+          ]
+        }
+      },
+      "ins": [
+        152,
+        0,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151
+      ],
+      "outs": [
+        153,
+        154
+      ]
+    },
+    {
+      "name": "mViewer",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mViewer",
+          "args": [
+            "-ct",
+            "1",
+            "-gray",
+            "2-mosaic.fits",
+            "-1s",
+            "max",
+            "gaussian",
+            "-png",
+            "2-mosaic.png"
+          ]
+        }
+      },
+      "ins": [
+        153
+      ],
+      "outs": [
+        155
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-k1430092.fits",
+            "p2mass-atlas-990502s-k1430092.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        161
+      ],
+      "outs": [
+        162,
+        163
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-k1350080.fits",
+            "p2mass-atlas-990502s-k1350080.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        164
+      ],
+      "outs": [
+        165,
+        166
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-k1430080.fits",
+            "p2mass-atlas-990502s-k1430080.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        167
+      ],
+      "outs": [
+        168,
+        169
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-k1440186.fits",
+            "p2mass-atlas-990502s-k1440186.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        170
+      ],
+      "outs": [
+        171,
+        172
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-k1440198.fits",
+            "p2mass-atlas-990502s-k1440198.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        173
+      ],
+      "outs": [
+        174,
+        175
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-k1420186.fits",
+            "p2mass-atlas-990502s-k1420186.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        176
+      ],
+      "outs": [
+        177,
+        178
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-k1420198.fits",
+            "p2mass-atlas-990502s-k1420198.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        179
+      ],
+      "outs": [
+        180,
+        181
+      ]
+    },
+    {
+      "name": "mProject",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mProject",
+          "args": [
+            "-X",
+            "2mass-atlas-990502s-k1350092.fits",
+            "p2mass-atlas-990502s-k1350092.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        1,
+        182
+      ],
+      "outs": [
+        183,
+        184
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "3-fit.000001.000003.txt",
+            "p2mass-atlas-990502s-k1430092.fits",
+            "p2mass-atlas-990502s-k1430080.fits",
+            "3-diff.000001.000003.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        162,
+        163,
+        168,
+        169,
+        1
+      ],
+      "outs": [
+        185
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "3-fit.000001.000004.txt",
+            "p2mass-atlas-990502s-k1430092.fits",
+            "p2mass-atlas-990502s-k1440186.fits",
+            "3-diff.000001.000004.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        162,
+        163,
+        171,
+        172,
+        1
+      ],
+      "outs": [
+        187
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "3-fit.000001.000006.txt",
+            "p2mass-atlas-990502s-k1430092.fits",
+            "p2mass-atlas-990502s-k1420186.fits",
+            "3-diff.000001.000006.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        162,
+        163,
+        177,
+        178,
+        1
+      ],
+      "outs": [
+        189
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "3-fit.000002.000006.txt",
+            "p2mass-atlas-990502s-k1350080.fits",
+            "p2mass-atlas-990502s-k1420186.fits",
+            "3-diff.000002.000006.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        165,
+        166,
+        177,
+        178,
+        1
+      ],
+      "outs": [
+        191
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "3-fit.000002.000007.txt",
+            "p2mass-atlas-990502s-k1350080.fits",
+            "p2mass-atlas-990502s-k1420198.fits",
+            "3-diff.000002.000007.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        165,
+        166,
+        180,
+        181,
+        1
+      ],
+      "outs": [
+        193
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "3-fit.000002.000008.txt",
+            "p2mass-atlas-990502s-k1350080.fits",
+            "p2mass-atlas-990502s-k1350092.fits",
+            "3-diff.000002.000008.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        165,
+        166,
+        183,
+        184,
+        1
+      ],
+      "outs": [
+        195
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "3-fit.000003.000004.txt",
+            "p2mass-atlas-990502s-k1430080.fits",
+            "p2mass-atlas-990502s-k1440186.fits",
+            "3-diff.000003.000004.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        168,
+        169,
+        171,
+        172,
+        1
+      ],
+      "outs": [
+        197
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "3-fit.000003.000005.txt",
+            "p2mass-atlas-990502s-k1430080.fits",
+            "p2mass-atlas-990502s-k1440198.fits",
+            "3-diff.000003.000005.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        168,
+        169,
+        174,
+        175,
+        1
+      ],
+      "outs": [
+        199
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "3-fit.000003.000006.txt",
+            "p2mass-atlas-990502s-k1430080.fits",
+            "p2mass-atlas-990502s-k1420186.fits",
+            "3-diff.000003.000006.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        168,
+        169,
+        177,
+        178,
+        1
+      ],
+      "outs": [
+        201
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "3-fit.000003.000007.txt",
+            "p2mass-atlas-990502s-k1430080.fits",
+            "p2mass-atlas-990502s-k1420198.fits",
+            "3-diff.000003.000007.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        168,
+        169,
+        180,
+        181,
+        1
+      ],
+      "outs": [
+        203
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "3-fit.000004.000005.txt",
+            "p2mass-atlas-990502s-k1440186.fits",
+            "p2mass-atlas-990502s-k1440198.fits",
+            "3-diff.000004.000005.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        171,
+        172,
+        174,
+        175,
+        1
+      ],
+      "outs": [
+        205
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "3-fit.000006.000007.txt",
+            "p2mass-atlas-990502s-k1420186.fits",
+            "p2mass-atlas-990502s-k1420198.fits",
+            "3-diff.000006.000007.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        177,
+        178,
+        180,
+        181,
+        1
+      ],
+      "outs": [
+        207
+      ]
+    },
+    {
+      "name": "mDiffFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mDiffFit",
+          "args": [
+            "-d",
+            "-s",
+            "3-fit.000006.000008.txt",
+            "p2mass-atlas-990502s-k1420186.fits",
+            "p2mass-atlas-990502s-k1350092.fits",
+            "3-diff.000006.000008.fits",
+            "region-oversized.hdr"
+          ]
+        }
+      },
+      "ins": [
+        177,
+        178,
+        183,
+        184,
+        1
+      ],
+      "outs": [
+        209
+      ]
+    },
+    {
+      "name": "mConcatFit",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mConcatFit",
+          "args": [
+            "3-stat.tbl",
+            "3-fits.tbl",
+            "."
+          ]
+        }
+      },
+      "ins": [
+        160,
+        185,
+        187,
+        189,
+        191,
+        193,
+        195,
+        197,
+        199,
+        201,
+        203,
+        205,
+        207,
+        209
+      ],
+      "outs": [
+        211
+      ]
+    },
+    {
+      "name": "mBgModel",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBgModel",
+          "args": [
+            "-i",
+            "100000",
+            "3-images.tbl",
+            "3-fits.tbl",
+            "3-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        156,
+        211
+      ],
+      "outs": [
+        212
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-k1430092.fits",
+            "c2mass-atlas-990502s-k1430092.fits",
+            "3-projected.tbl",
+            "3-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        162,
+        163,
+        158,
+        212
+      ],
+      "outs": [
+        213,
+        214
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-k1350080.fits",
+            "c2mass-atlas-990502s-k1350080.fits",
+            "3-projected.tbl",
+            "3-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        165,
+        166,
+        158,
+        212
+      ],
+      "outs": [
+        215,
+        216
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-k1430080.fits",
+            "c2mass-atlas-990502s-k1430080.fits",
+            "3-projected.tbl",
+            "3-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        168,
+        169,
+        158,
+        212
+      ],
+      "outs": [
+        217,
+        218
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-k1440186.fits",
+            "c2mass-atlas-990502s-k1440186.fits",
+            "3-projected.tbl",
+            "3-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        171,
+        172,
+        158,
+        212
+      ],
+      "outs": [
+        219,
+        220
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-k1440198.fits",
+            "c2mass-atlas-990502s-k1440198.fits",
+            "3-projected.tbl",
+            "3-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        174,
+        175,
+        158,
+        212
+      ],
+      "outs": [
+        221,
+        222
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-k1420186.fits",
+            "c2mass-atlas-990502s-k1420186.fits",
+            "3-projected.tbl",
+            "3-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        177,
+        178,
+        158,
+        212
+      ],
+      "outs": [
+        223,
+        224
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-k1420198.fits",
+            "c2mass-atlas-990502s-k1420198.fits",
+            "3-projected.tbl",
+            "3-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        180,
+        181,
+        158,
+        212
+      ],
+      "outs": [
+        225,
+        226
+      ]
+    },
+    {
+      "name": "mBackground",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mBackground",
+          "args": [
+            "-t",
+            "p2mass-atlas-990502s-k1350092.fits",
+            "c2mass-atlas-990502s-k1350092.fits",
+            "3-projected.tbl",
+            "3-corrections.tbl"
+          ]
+        }
+      },
+      "ins": [
+        183,
+        184,
+        158,
+        212
+      ],
+      "outs": [
+        227,
+        228
+      ]
+    },
+    {
+      "name": "mImgtbl",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mImgtbl",
+          "args": [
+            ".",
+            "-t",
+            "3-corrected.tbl",
+            "3-updated-corrected.tbl"
+          ]
+        }
+      },
+      "ins": [
+        159,
+        213,
+        215,
+        217,
+        219,
+        221,
+        223,
+        225,
+        227
+      ],
+      "outs": [
+        229
+      ]
+    },
+    {
+      "name": "mAdd",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mAdd",
+          "args": [
+            "-e",
+            "3-updated-corrected.tbl",
+            "region.hdr",
+            "3-mosaic.fits"
+          ]
+        }
+      },
+      "ins": [
+        229,
+        0,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228
+      ],
+      "outs": [
+        230,
+        231
+      ]
+    },
+    {
+      "name": "mViewer",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mViewer",
+          "args": [
+            "-ct",
+            "1",
+            "-gray",
+            "3-mosaic.fits",
+            "-1s",
+            "max",
+            "gaussian",
+            "-png",
+            "3-mosaic.png"
+          ]
+        }
+      },
+      "ins": [
+        230
+      ],
+      "outs": [
+        232
+      ]
+    },
+    {
+      "name": "mViewer",
+      "type": "dataflow",
+      "function": "{{function}}",
+      "firingLimit": 1,
+      "config": {
+        "executor": {
+          "executable": "mViewer",
+          "args": [
+            "-red",
+            "1-mosaic.fits",
+            "-0.5s",
+            "max",
+            "gaussian-log",
+            "-green",
+            "2-mosaic.fits",
+            "-0.5s",
+            "max",
+            "gaussian-log",
+            "-blue",
+            "3-mosaic.fits",
+            "-0.5s",
+            "max",
+            "gaussian-log",
+            "-png",
+            "mosaic-color.png"
+          ]
+        }
+      },
+      "ins": [
+        76,
+        153,
+        230
+      ],
+      "outs": [
+        233
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "name": "region.hdr",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "region-oversized.hdr",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "1-images.tbl",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "1-raw.tbl",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "1-projected.tbl",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "1-corrected.tbl",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "1-stat.tbl",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "2mass-atlas-990502s-j1420198.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-j1420198.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-j1420198_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-j1350092.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-j1350092.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-j1350092_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-j1420186.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-j1420186.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-j1420186_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-j1430080.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-j1430080.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-j1430080_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-j1440198.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-j1440198.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-j1440198_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-j1350080.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-j1350080.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-j1350080_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-j1430092.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-j1430092.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-j1430092_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-j1440186.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-j1440186.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-j1440186_area.fits"
+    },
+    {
+      "name": "1-fit.000001.000003.txt"
+    },
+    {
+      "name": "1-diff.000001.000003.fits"
+    },
+    {
+      "name": "1-fit.000001.000004.txt"
+    },
+    {
+      "name": "1-diff.000001.000004.fits"
+    },
+    {
+      "name": "1-fit.000001.000006.txt"
+    },
+    {
+      "name": "1-diff.000001.000006.fits"
+    },
+    {
+      "name": "1-fit.000002.000003.txt"
+    },
+    {
+      "name": "1-diff.000002.000003.fits"
+    },
+    {
+      "name": "1-fit.000002.000006.txt"
+    },
+    {
+      "name": "1-diff.000002.000006.fits"
+    },
+    {
+      "name": "1-fit.000003.000004.txt"
+    },
+    {
+      "name": "1-diff.000003.000004.fits"
+    },
+    {
+      "name": "1-fit.000003.000006.txt"
+    },
+    {
+      "name": "1-diff.000003.000006.fits"
+    },
+    {
+      "name": "1-fit.000003.000007.txt"
+    },
+    {
+      "name": "1-diff.000003.000007.fits"
+    },
+    {
+      "name": "1-fit.000004.000005.txt"
+    },
+    {
+      "name": "1-diff.000004.000005.fits"
+    },
+    {
+      "name": "1-fit.000004.000007.txt"
+    },
+    {
+      "name": "1-diff.000004.000007.fits"
+    },
+    {
+      "name": "1-fit.000004.000008.txt"
+    },
+    {
+      "name": "1-diff.000004.000008.fits"
+    },
+    {
+      "name": "1-fit.000005.000008.txt"
+    },
+    {
+      "name": "1-diff.000005.000008.fits"
+    },
+    {
+      "name": "1-fit.000007.000008.txt"
+    },
+    {
+      "name": "1-diff.000007.000008.fits"
+    },
+    {
+      "name": "1-fits.tbl"
+    },
+    {
+      "name": "1-corrections.tbl"
+    },
+    {
+      "name": "c2mass-atlas-990502s-j1420198.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-j1420198_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-j1350092.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-j1350092_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-j1420186.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-j1420186_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-j1430080.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-j1430080_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-j1440198.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-j1440198_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-j1350080.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-j1350080_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-j1430092.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-j1430092_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-j1440186.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-j1440186_area.fits"
+    },
+    {
+      "name": "1-updated-corrected.tbl"
+    },
+    {
+      "name": "1-mosaic.fits"
+    },
+    {
+      "name": "1-mosaic_area.fits"
+    },
+    {
+      "name": "1-mosaic.png"
+    },
+    {
+      "name": "2-images.tbl",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "2-raw.tbl",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "2-projected.tbl",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "2-corrected.tbl",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "2-stat.tbl",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "2mass-atlas-990502s-h1440198.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-h1440198.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-h1440198_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-h1350080.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-h1350080.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-h1350080_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-h1350092.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-h1350092.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-h1350092_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-h1430092.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-h1430092.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-h1430092_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-h1440186.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-h1440186.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-h1440186_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-h1420198.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-h1420198.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-h1420198_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-h1420186.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-h1420186.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-h1420186_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-h1430080.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-h1430080.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-h1430080_area.fits"
+    },
+    {
+      "name": "2-fit.000001.000005.txt"
+    },
+    {
+      "name": "2-diff.000001.000005.fits"
+    },
+    {
+      "name": "2-fit.000001.000008.txt"
+    },
+    {
+      "name": "2-diff.000001.000008.fits"
+    },
+    {
+      "name": "2-fit.000002.000003.txt"
+    },
+    {
+      "name": "2-diff.000002.000003.fits"
+    },
+    {
+      "name": "2-fit.000002.000006.txt"
+    },
+    {
+      "name": "2-diff.000002.000006.fits"
+    },
+    {
+      "name": "2-fit.000002.000007.txt"
+    },
+    {
+      "name": "2-diff.000002.000007.fits"
+    },
+    {
+      "name": "2-fit.000003.000007.txt"
+    },
+    {
+      "name": "2-diff.000003.000007.fits"
+    },
+    {
+      "name": "2-fit.000004.000005.txt"
+    },
+    {
+      "name": "2-diff.000004.000005.fits"
+    },
+    {
+      "name": "2-fit.000004.000007.txt"
+    },
+    {
+      "name": "2-diff.000004.000007.fits"
+    },
+    {
+      "name": "2-fit.000004.000008.txt"
+    },
+    {
+      "name": "2-diff.000004.000008.fits"
+    },
+    {
+      "name": "2-fit.000005.000008.txt"
+    },
+    {
+      "name": "2-diff.000005.000008.fits"
+    },
+    {
+      "name": "2-fit.000006.000007.txt"
+    },
+    {
+      "name": "2-diff.000006.000007.fits"
+    },
+    {
+      "name": "2-fit.000006.000008.txt"
+    },
+    {
+      "name": "2-diff.000006.000008.fits"
+    },
+    {
+      "name": "2-fit.000007.000008.txt"
+    },
+    {
+      "name": "2-diff.000007.000008.fits"
+    },
+    {
+      "name": "2-fits.tbl"
+    },
+    {
+      "name": "2-corrections.tbl"
+    },
+    {
+      "name": "c2mass-atlas-990502s-h1440198.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-h1440198_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-h1350080.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-h1350080_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-h1350092.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-h1350092_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-h1430092.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-h1430092_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-h1440186.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-h1440186_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-h1420198.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-h1420198_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-h1420186.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-h1420186_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-h1430080.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-h1430080_area.fits"
+    },
+    {
+      "name": "2-updated-corrected.tbl"
+    },
+    {
+      "name": "2-mosaic.fits"
+    },
+    {
+      "name": "2-mosaic_area.fits"
+    },
+    {
+      "name": "2-mosaic.png"
+    },
+    {
+      "name": "3-images.tbl",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "3-raw.tbl",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "3-projected.tbl",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "3-corrected.tbl",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "3-stat.tbl",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "2mass-atlas-990502s-k1430092.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-k1430092.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-k1430092_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-k1350080.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-k1350080.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-k1350080_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-k1430080.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-k1430080.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-k1430080_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-k1440186.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-k1440186.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-k1440186_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-k1440198.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-k1440198.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-k1440198_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-k1420186.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-k1420186.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-k1420186_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-k1420198.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-k1420198.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-k1420198_area.fits"
+    },
+    {
+      "name": "2mass-atlas-990502s-k1350092.fits",
+      "data": [
+        {}
+      ]
+    },
+    {
+      "name": "p2mass-atlas-990502s-k1350092.fits"
+    },
+    {
+      "name": "p2mass-atlas-990502s-k1350092_area.fits"
+    },
+    {
+      "name": "3-fit.000001.000003.txt"
+    },
+    {
+      "name": "3-diff.000001.000003.fits"
+    },
+    {
+      "name": "3-fit.000001.000004.txt"
+    },
+    {
+      "name": "3-diff.000001.000004.fits"
+    },
+    {
+      "name": "3-fit.000001.000006.txt"
+    },
+    {
+      "name": "3-diff.000001.000006.fits"
+    },
+    {
+      "name": "3-fit.000002.000006.txt"
+    },
+    {
+      "name": "3-diff.000002.000006.fits"
+    },
+    {
+      "name": "3-fit.000002.000007.txt"
+    },
+    {
+      "name": "3-diff.000002.000007.fits"
+    },
+    {
+      "name": "3-fit.000002.000008.txt"
+    },
+    {
+      "name": "3-diff.000002.000008.fits"
+    },
+    {
+      "name": "3-fit.000003.000004.txt"
+    },
+    {
+      "name": "3-diff.000003.000004.fits"
+    },
+    {
+      "name": "3-fit.000003.000005.txt"
+    },
+    {
+      "name": "3-diff.000003.000005.fits"
+    },
+    {
+      "name": "3-fit.000003.000006.txt"
+    },
+    {
+      "name": "3-diff.000003.000006.fits"
+    },
+    {
+      "name": "3-fit.000003.000007.txt"
+    },
+    {
+      "name": "3-diff.000003.000007.fits"
+    },
+    {
+      "name": "3-fit.000004.000005.txt"
+    },
+    {
+      "name": "3-diff.000004.000005.fits"
+    },
+    {
+      "name": "3-fit.000006.000007.txt"
+    },
+    {
+      "name": "3-diff.000006.000007.fits"
+    },
+    {
+      "name": "3-fit.000006.000008.txt"
+    },
+    {
+      "name": "3-diff.000006.000008.fits"
+    },
+    {
+      "name": "3-fits.tbl"
+    },
+    {
+      "name": "3-corrections.tbl"
+    },
+    {
+      "name": "c2mass-atlas-990502s-k1430092.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-k1430092_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-k1350080.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-k1350080_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-k1430080.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-k1430080_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-k1440186.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-k1440186_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-k1440198.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-k1440198_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-k1420186.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-k1420186_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-k1420198.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-k1420198_area.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-k1350092.fits"
+    },
+    {
+      "name": "c2mass-atlas-990502s-k1350092_area.fits"
+    },
+    {
+      "name": "3-updated-corrected.tbl"
+    },
+    {
+      "name": "3-mosaic.fits"
+    },
+    {
+      "name": "3-mosaic_area.fits"
+    },
+    {
+      "name": "3-mosaic.png"
+    },
+    {
+      "name": "mosaic-color.png"
+    }
+  ],
+  "ins": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    13,
+    16,
+    19,
+    22,
+    25,
+    28,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    87,
+    90,
+    93,
+    96,
+    99,
+    102,
+    105,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    164,
+    167,
+    170,
+    173,
+    176,
+    179,
+    182
+  ],
+  "outs": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    17,
+    18,
+    20,
+    21,
+    23,
+    24,
+    26,
+    27,
+    29,
+    30,
+    31,
+    33,
+    35,
+    37,
+    39,
+    41,
+    43,
+    45,
+    47,
+    49,
+    51,
+    53,
+    55,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    85,
+    86,
+    88,
+    89,
+    91,
+    92,
+    94,
+    95,
+    97,
+    98,
+    100,
+    101,
+    103,
+    104,
+    106,
+    107,
+    108,
+    110,
+    112,
+    114,
+    116,
+    118,
+    120,
+    122,
+    124,
+    126,
+    128,
+    130,
+    132,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    162,
+    163,
+    165,
+    166,
+    168,
+    169,
+    171,
+    172,
+    174,
+    175,
+    177,
+    178,
+    180,
+    181,
+    183,
+    184,
+    185,
+    187,
+    189,
+    191,
+    193,
+    195,
+    197,
+    199,
+    201,
+    203,
+    205,
+    207,
+    209,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233
+  ]
+}

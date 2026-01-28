@@ -1,0 +1,17 @@
+|cntr1|cntr2|                             plus|                            minus|                   diff|                   stat|
+| long| long|                             char|                             char|                   char|                   char|
+|     |     |                                 |                                 |                       |                       |
+| null| null|                             null|                             null|                   null|                   null|
+     1     5 2mass-atlas-990502s-h1440198.fits 2mass-atlas-990502s-h1440186.fits diff.000001.000005.fits 2-fit.000001.000005.txt 
+     1     8 2mass-atlas-990502s-h1440198.fits 2mass-atlas-990502s-h1430080.fits diff.000001.000008.fits 2-fit.000001.000008.txt 
+     2     3 2mass-atlas-990502s-h1350080.fits 2mass-atlas-990502s-h1350092.fits diff.000002.000003.fits 2-fit.000002.000003.txt 
+     2     6 2mass-atlas-990502s-h1350080.fits 2mass-atlas-990502s-h1420198.fits diff.000002.000006.fits 2-fit.000002.000006.txt 
+     2     7 2mass-atlas-990502s-h1350080.fits 2mass-atlas-990502s-h1420186.fits diff.000002.000007.fits 2-fit.000002.000007.txt 
+     3     7 2mass-atlas-990502s-h1350092.fits 2mass-atlas-990502s-h1420186.fits diff.000003.000007.fits 2-fit.000003.000007.txt 
+     4     5 2mass-atlas-990502s-h1430092.fits 2mass-atlas-990502s-h1440186.fits diff.000004.000005.fits 2-fit.000004.000005.txt 
+     4     7 2mass-atlas-990502s-h1430092.fits 2mass-atlas-990502s-h1420186.fits diff.000004.000007.fits 2-fit.000004.000007.txt 
+     4     8 2mass-atlas-990502s-h1430092.fits 2mass-atlas-990502s-h1430080.fits diff.000004.000008.fits 2-fit.000004.000008.txt 
+     5     8 2mass-atlas-990502s-h1440186.fits 2mass-atlas-990502s-h1430080.fits diff.000005.000008.fits 2-fit.000005.000008.txt 
+     6     7 2mass-atlas-990502s-h1420198.fits 2mass-atlas-990502s-h1420186.fits diff.000006.000007.fits 2-fit.000006.000007.txt 
+     6     8 2mass-atlas-990502s-h1420198.fits 2mass-atlas-990502s-h1430080.fits diff.000006.000008.fits 2-fit.000006.000008.txt 
+     7     8 2mass-atlas-990502s-h1420186.fits 2mass-atlas-990502s-h1430080.fits diff.000007.000008.fits 2-fit.000007.000008.txt 

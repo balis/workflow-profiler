@@ -1,0 +1,251 @@
+workflow_profiler_report:
+  version: '1.0'
+  generated_at: '2026-01-28T22:48:02.402723'
+  workflow:
+    name: Soykb157
+    domain: genomics
+    total_tasks: 156
+    unique_task_types: 14
+    max_parallelism: 100
+    critical_path_length: 11
+  recommendations:
+    alignment_to_reference:
+      cpu_request: 8000m
+      cpu_limit: 10000m
+      memory_request: 20Gi
+      memory_limit: 24Gi
+      confidence: 0.6
+      rationale: Based on the profile, CPU usage is 80% and memory usage is 20480MB.
+        I'm setting the CPU request to 8000m and the limit to 10000m to allow for
+        bursts. The memory request is set to 20Gi, and the limit is set to 24Gi to
+        provide a buffer considering the missing details on BWA algorithms and datasets.
+        This is a read-heavy task, so ensure sufficient I/O bandwidth.
+    sort_sam:
+      cpu_request: 9500m
+      cpu_limit: 12000m
+      memory_request: 64Gi
+      memory_limit: 70Gi
+      confidence: 0.3
+      rationale: The profile indicates 95% CPU usage and 65536MB memory. The confidence
+        is low. Given the high resource consumption, the CPU request is set to 9500m
+        and the limit to 12000m to accommodate potential spikes. The memory request
+        is set to 64Gi, and the limit is set to 70Gi. Monitor the actual memory usage
+        closely. The task is balanced I/O.
+    dedup:
+      cpu_request: 3000m
+      cpu_limit: 4000m
+      memory_request: 2Gi
+      memory_limit: 4Gi
+      confidence: 0.6
+      rationale: Profile shows 30% CPU and 2048MB memory. CPU request is 3000m, limit
+        is 4000m. Memory request is 2Gi, limit is 4Gi. Monitor I/O patterns (sequential
+        vs random).
+    add_replace:
+      cpu_request: 6000m
+      cpu_limit: 8000m
+      memory_request: 500Mi
+      memory_limit: 1Gi
+      confidence: 0.6
+      rationale: 'Profile: 60% CPU, 500MB memory. CPU request = 6000m, limit = 8000m.
+        Memory request = 500Mi, limit = 1Gi. Monitor memory usage based on input file
+        size.'
+    realign_target_creator:
+      cpu_request: 7000m
+      cpu_limit: 9000m
+      memory_request: 3500Mi
+      memory_limit: 4Gi
+      confidence: 0.6
+      rationale: 'Profile: 70% CPU, 3500MB memory. CPU request = 7000m, limit = 9000m.
+        Memory request = 3500Mi, limit = 4Gi. Monitor memory based on input BAM/VCF
+        and reference genome size.'
+    indel_realign:
+      cpu_request: 6000m
+      cpu_limit: 8000m
+      memory_request: 4Gi
+      memory_limit: 5Gi
+      confidence: 0.7
+      rationale: 'Profile: 60% CPU, 4096MB memory. CPU request = 6000m, limit = 8000m.
+        Memory request = 4Gi, limit = 5Gi. Monitor CPU utilization and I/O based on
+        input/output file sizes.'
+    haplotype_caller:
+      cpu_request: 8000m
+      cpu_limit: 10000m
+      memory_request: 4Gi
+      memory_limit: 6Gi
+      confidence: 0.7
+      rationale: 'Profile: 80% CPU, 4096MB memory. CPU request = 8000m, limit = 10000m.
+        Memory request = 4Gi, limit = 6Gi. Monitor memory based on genome size and
+        read depth.  Ensure sufficient I/O bandwidth for read-heavy task.'
+    merge_gcvf:
+      cpu_request: 6000m
+      cpu_limit: 8000m
+      memory_request: 1Gi
+      memory_limit: 2Gi
+      confidence: 0.7
+      rationale: 'Profile: 60% CPU, 1024MB memory. CPU request = 6000m, limit = 8000m.
+        Memory request = 1Gi, limit = 2Gi. Monitor CPU and memory based on input size
+        and complexity.'
+    genotype_gvcfs:
+      cpu_request: 2000m
+      cpu_limit: 4000m
+      memory_request: 64Gi
+      memory_limit: 70Gi
+      confidence: 0.4
+      rationale: 'Profile: 20% CPU, 94304MB memory. CPU request = 2000m, limit = 4000m.
+        Memory request = 64Gi, limit = 70Gi. The initial memory recommendation is
+        very high and conflicting information exists. The NIH HPC documentation suggests
+        increasing memory doesn''t improve performance (https://hpc.nih.gov/training/gatk_tutorial/genotype-gvcfs.html),
+        while a GitHub issue suggests memory problems (https://github.com/broadinstitute/gatk/issues/7968).
+        Allocate 64Gi initially, with a 70Gi limit, but actively monitor memory usage
+        and adjust downwards if possible. I/O is balanced.'
+    combine_variants:
+      cpu_request: 6000m
+      cpu_limit: 8000m
+      memory_request: 4Gi
+      memory_limit: 5Gi
+      confidence: 0.7
+      rationale: 'Profile: 60% CPU, 4096MB memory. CPU request = 6000m, limit = 8000m.
+        Memory request = 4Gi, limit = 5Gi. Monitor CPU based on number of variants/samples
+        and reference genome complexity. Also, monitor impact of annotation options.'
+    select_variants_snp:
+      cpu_request: 6000m
+      cpu_limit: 8000m
+      memory_request: 2Gi
+      memory_limit: 3Gi
+      confidence: 0.6
+      rationale: 'Profile: 60% CPU, 2048MB memory. CPU request = 6000m, limit = 8000m.
+        Memory request = 2Gi, limit = 3Gi. Monitor memory usage, referencing IGV context
+        from UCLA tutorial.'
+    filtering_snp:
+      cpu_request: 6000m
+      cpu_limit: 8000m
+      memory_request: 2Gi
+      memory_limit: 3Gi
+      confidence: 0.6
+      rationale: 'Profile: 60% CPU, 2048MB memory. CPU request = 6000m, limit = 8000m.
+        Memory request = 2Gi, limit = 3Gi. Monitor CPU and I/O performance.'
+    select_variants_indel:
+      cpu_request: 6000m
+      cpu_limit: 8000m
+      memory_request: 60Gi
+      memory_limit: 64Gi
+      confidence: 0.6
+      rationale: 'Profile: 60% CPU, 61440MB memory. CPU request = 6000m, limit = 8000m.
+        Memory request = 60Gi, limit = 64Gi. CPU depends heavily on VCF file size
+        and filtering criteria. I/O depends on file sizes and storage speed.'
+    filtering_indel:
+      cpu_request: 7000m
+      cpu_limit: 9000m
+      memory_request: 24Gi
+      memory_limit: 28Gi
+      confidence: 0.7
+      rationale: 'Profile: 70% CPU, 24576MB memory. CPU request = 7000m, limit = 9000m.
+        Memory request = 24Gi, limit = 28Gi. Resource usage depends heavily on tools
+        and parameters used (https://pmc.ncbi.nlm.nih.gov/articles/PMC8862519/). Needs
+        dataset size and filtering parameters. Consider file formats (BAM, CRAM, VCF)
+        for I/O.'
+  profiles:
+    alignment_to_reference:
+      category: balanced
+      cpu_util: 0.8
+      memory_mb: 20480
+      io_pattern: read_heavy
+      confidence: 0.6
+    sort_sam:
+      category: balanced
+      cpu_util: 0.95
+      memory_mb: 65536
+      io_pattern: balanced
+      confidence: 0.3
+    dedup:
+      category: memory_bound
+      cpu_util: 0.3
+      memory_mb: 2048
+      io_pattern: balanced
+      confidence: 0.6
+    add_replace:
+      category: balanced
+      cpu_util: 0.6
+      memory_mb: 500
+      io_pattern: balanced
+      confidence: 0.6
+    realign_target_creator:
+      category: CPU_bound
+      cpu_util: 0.7
+      memory_mb: 3500
+      io_pattern: balanced
+      confidence: 0.6
+    indel_realign:
+      category: balanced
+      cpu_util: 0.6
+      memory_mb: 4096
+      io_pattern: balanced
+      confidence: 0.7
+    haplotype_caller:
+      category: CPU_bound
+      cpu_util: 0.8
+      memory_mb: 4096
+      io_pattern: read_heavy
+      confidence: 0.7
+    merge_gcvf:
+      category: balanced
+      cpu_util: 0.6
+      memory_mb: 1024
+      io_pattern: balanced
+      confidence: 0.7
+    genotype_gvcfs:
+      category: memory_bound
+      cpu_util: 0.2
+      memory_mb: 94304
+      io_pattern: balanced
+      confidence: 0.39999999999999997
+    combine_variants:
+      category: balanced
+      cpu_util: 0.6
+      memory_mb: 4096
+      io_pattern: balanced
+      confidence: 0.7
+    select_variants_snp:
+      category: balanced
+      cpu_util: 0.6
+      memory_mb: 2048
+      io_pattern: balanced
+      confidence: 0.6
+    filtering_snp:
+      category: balanced
+      cpu_util: 0.6
+      memory_mb: 2048
+      io_pattern: balanced
+      confidence: 0.6
+    select_variants_indel:
+      category: balanced
+      cpu_util: 0.6
+      memory_mb: 61440
+      io_pattern: balanced
+      confidence: 0.6
+    filtering_indel:
+      category: balanced
+      cpu_util: 0.7
+      memory_mb: 24576
+      io_pattern: balanced
+      confidence: 0.7
+  summary:
+    total_cpu_at_peak: 'Assuming max parallelism of 100, and conservatively assuming
+      that all task types can run concurrently at the request level: (8 + 9.5 + 3
+      + 6 + 7 + 6 + 8 + 6 + 2 + 6 + 6 + 6 + 6 + 7) * 7.14 = 607.14 cores. But we also
+      need to account for tasks running concurrently. However, we can safely say that
+      607 cores is a high upper bound.'
+    total_memory_at_peak: 'Assuming max parallelism of 100, and conservatively assuming
+      that all task types can run concurrently at the request level: (20 + 64 + 2
+      + 0.5 + 3.5 + 4 + 4 + 1 + 64 + 4 + 2 + 2 + 60 + 24) * 7.14 = 1762.26 GiB. However,
+      we can safely say that 1762 GiB is a high upper bound.  Given that many tasks
+      have lower confidence, we should monitor memory consumption closely.'
+    resource_efficiency_notes: The memory estimates for sort_sam and genotype_gvcfs
+      are quite high and have low confidence. Monitoring these tasks is crucial. The
+      total CPU/memory at peak are overestimates, but serve as initial bounds. Consider
+      co-location opportunities for tasks with low CPU usage to improve efficiency.
+    key_bottlenecks:
+    - sort_sam
+    - genotype_gvcfs
+    - alignment_to_reference
+    - filtering_indel
